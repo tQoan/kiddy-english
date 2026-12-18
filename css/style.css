@@ -155,50 +155,7 @@ ul, ol { list-style: none; }
 }
 .brand { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
 .logo-mark { display: flex; align-items: center; }
-.logo-svg { width: 340px; height: 79px; display: block; overflow: visible; }
 .brand-sub { display: none; }
-
-/* Animated logo: bobbing wordmark letters */
-.logo-letter {
-  animation: letterBob 2.6s ease-in-out infinite;
-  animation-delay: calc(var(--i) * 0.08s);
-}
-@keyframes letterBob {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-2.5px); }
-}
-/* Twinkling stars */
-.tw-star { transform-box: fill-box; transform-origin: center; }
-.ts1 { animation: twinkle 1.8s ease-in-out infinite; }
-.ts2 { animation: twinkle 2.2s ease-in-out infinite 0.4s; }
-.ts3 { animation: twinkle 1.6s ease-in-out infinite 0.9s; }
-@keyframes twinkle {
-  0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
-  50% { transform: scale(1.35) rotate(18deg); opacity: 0.75; filter: drop-shadow(0 0 5px #F5C542); }
-}
-/* Smiling star inside 'a' */
-.logo-a-star { transform-box: fill-box; transform-origin: center; animation: aStarPop 2.4s ease-in-out infinite; }
-@keyframes aStarPop {
-  0%, 100% { transform: translate(112px,30px) scale(1) rotate(0deg); }
-  50% { transform: translate(112px,30px) scale(1.18) rotate(10deg); }
-}
-/* Graduation cap tilt on hover */
-.logo-cap {
-  transform-box: fill-box;
-  transform-origin: 0px 8px;
-  transition: transform 0.4s cubic-bezier(.34,1.56,.64,1);
-}
-.brand:hover .logo-cap { transform: translate(170px,8px) rotate(-14deg) translateY(-3px) !important; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.12)); }
-/* Swoosh shimmer */
-.swoosh-star { transform-box: fill-box; transform-origin: center; animation: twinkle 2s ease-in-out infinite 0.2s; }
-.logo-swoosh path:first-child { stroke-dasharray: 260; stroke-dashoffset: 0; }
-/* Whole logo gentle float */
-.logo-svg { animation: logoFloat 4s ease-in-out infinite; overflow: visible; }
-@keyframes logoFloat {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-2px); }
-}
-.brand:hover .tw-star { filter: drop-shadow(0 0 6px #F5C542); opacity: 1; }
 
 /* Nav */
 .main-nav {
@@ -1299,7 +1256,6 @@ ul, ol { list-style: none; }
 @media (max-width: 680px) {
   .section-inner { width: min(1180px, calc(100% - 40px)); }
   .site-header { padding: 10px 16px; }
-  .logo-svg { width: 205px; height: 48px; }
   .brand-sub { margin-left: 16px; font-size: 0.56rem; }
   .header-right .stat-label { display: none; }
   .stat-pill { padding: 8px 10px; }
@@ -1385,7 +1341,6 @@ ul, ol { list-style: none; }
   border-bottom: 2px solid var(--club-ink);
   box-shadow: 0 4px 0 rgba(24,36,59,.06);
 }
-.home-page .logo-svg { width: 306px; height: 72px; }
 .home-page .main-nav { gap: 6px; margin-left: auto; }
 .home-page .nav-link { color: var(--club-ink); border-radius: 999px; font-size: .91rem; }
 .home-page .nav-link:hover { background: #F5EAD8; }
@@ -1477,11 +1432,9 @@ ul, ol { list-style: none; }
 .home-page :focus-visible { outline: 3px solid #0052B4; outline-offset: 4px; }
 @media (max-width: 1020px) {
   .home-page .site-header { padding: 8px 20px; }
-  .home-page .logo-svg { width: 280px; height: 66px; }
 }
 @media (max-width: 680px) {
   .home-page .site-header { padding: 7px 14px; }
-  .home-page .logo-svg { width: 215px; height: 52px; }
   .home-page .hero { padding: 34px 0 52px; }
   .home-page .hero-inner { width: min(calc(100% - 36px), 560px); gap: 28px; }
   .home-page .hero-title { font-size: clamp(2.8rem, 12vw, 4.1rem); }
@@ -1492,4 +1445,26 @@ ul, ol { list-style: none; }
   .home-page .map-wrap { padding: 18px 8px 8px; border-radius: 23px; box-shadow: 5px 5px 0 var(--club-ink); }
   .home-page .learning-step { min-height: auto; }
   .home-page .registration-card { box-shadow: 5px 5px 0 var(--club-ink); }
+}
+.home-page .brand { gap: 12px; }
+.home-page .logo-mark { display: inline-flex; align-items: center; gap: 11px; }
+.home-page .logo-icon { display: block; width: 58px; height: 58px; flex: 0 0 auto; filter: drop-shadow(0 3px 0 rgba(23,36,59,.14)); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
+.home-page .brand:hover .logo-icon { transform: rotate(-5deg) scale(1.05); }
+.home-page .logo-lockup { display: flex; flex-direction: column; gap: 0; line-height: 1; }
+.home-page .logo-word { display: flex; font-family: 'Fredoka', sans-serif; font-size: 33px; font-weight: 700; letter-spacing: -.045em; }
+.home-page .logo-word-nna { color: #FF5C77; }
+.home-page .logo-word-kiddy { color: #0052B4; }
+.home-page .logo-tagline { margin-top: 5px; color: #64748B; font: 700 8px/1 'Quicksand', sans-serif; letter-spacing: .18em; }
+.home-page .footer-logo { display: flex; gap: 5px; font-family: 'Fredoka', sans-serif; letter-spacing: -.045em; }
+.home-page .footer-logo span:first-child { color: #FF8FA5; }
+.home-page .footer-logo span:last-child { color: #A8DFFF; }
+@media (max-width: 1020px) {
+  .home-page .logo-icon { width: 54px; height: 54px; }
+  .home-page .logo-word { font-size: 31px; }
+}
+@media (max-width: 680px) {
+  .home-page .logo-icon { width: 47px; height: 47px; }
+  .home-page .logo-mark { gap: 8px; }
+  .home-page .logo-word { font-size: 27px; }
+  .home-page .logo-tagline { font-size: 7px; letter-spacing: .12em; }
 }

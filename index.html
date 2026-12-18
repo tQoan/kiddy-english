@@ -17,96 +17,19 @@
   <header class="site-header" id="site-header">
     <a class="brand" href="#home" aria-label="NnaKiddy về trang đầu">
       <div class="logo-mark" aria-hidden="true">
-        <svg class="logo-svg" viewBox="0 0 390 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NnaKiddy — Learn, Play, Grow">
-          <defs>
-            <linearGradient id="logoPink" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" style="stop-color:#FF7A90"/>
-              <stop offset="100%" style="stop-color:#FF4F6D"/>
-            </linearGradient>
-            <linearGradient id="logoBlue" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" style="stop-color:#1E6FE0"/>
-              <stop offset="100%" style="stop-color:#0047A3"/>
-            </linearGradient>
-            <filter id="starGlow" x="-60%" y="-60%" width="220%" height="220%">
-              <feGaussianBlur stdDeviation="1.8" result="blur"/>
-              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-            </filter>
-          </defs>
-
-          <!-- decorative sparkles -->
-          <g class="logo-stars" filter="url(#starGlow)">
-            <polygon class="tw-star ts1" fill="#F5C542" points="14,10 16.1,15.2 21.6,15.6 17.3,19.2 18.7,24.4 14,21 9.3,24.4 10.7,19.2 6.4,15.6 11.9,15.2"/>
-            <polygon class="tw-star ts2" fill="#FF8FA5" points="372,12 373.6,16 377.8,16.3 374.5,19 375.6,23 372,20.4 368.4,23 369.5,19 366.2,16.3 370.4,16"/>
-            <circle class="tw-star ts3" fill="#7EC8FF" cx="354" cy="17" r="2.6"/>
-          </g>
-
-          <!-- wordmark: Nna (coral) + Kiddy (blue) -->
-          <g class="logo-wordmark" font-family="Fredoka, 'Baloo 2', sans-serif" font-weight="700" font-size="46">
-            <text class="logo-text-main" x="18" y="46">
-              <tspan class="logo-letter logo-nna" style="--i:0" fill="url(#logoPink)">N</tspan><tspan class="logo-letter logo-nna" style="--i:1" fill="url(#logoPink)">n</tspan><tspan class="logo-letter logo-nna" style="--i:2" fill="url(#logoPink)">a</tspan><tspan class="logo-letter logo-kiddy" style="--i:3" fill="url(#logoBlue)">K</tspan><tspan class="logo-letter logo-kiddy" style="--i:4" fill="url(#logoBlue)">i</tspan><tspan class="logo-letter logo-kiddy" style="--i:5" fill="url(#logoBlue)">d</tspan><tspan class="logo-letter logo-kiddy" style="--i:6" fill="url(#logoBlue)">d</tspan><tspan class="logo-letter logo-kiddy" style="--i:7" fill="url(#logoBlue)">y</tspan>
-            </text>
-          </g>
-
-          <!-- smiling star inside the 'a' (second letter group) -->
-          <g class="logo-a-star" transform="translate(112,30)">
-            <polygon fill="#F5C542" points="0,-7 1.8,-2.2 6.8,-2 2.8,1.2 4.1,6 0,3 -4.1,6 -2.8,1.2 -6.8,-2 -1.8,-2.2"/>
-            <circle cx="-1.3" cy="-0.2" r="0.7" fill="#8A5A00"/>
-            <circle cx="1.3" cy="-0.2" r="0.7" fill="#8A5A00"/>
-            <path d="M-1.5,1.8 Q0,3.2 1.5,1.8" fill="none" stroke="#8A5A00" stroke-width="0.7" stroke-linecap="round"/>
-          </g>
-
-          <!-- graduation cap on the dot of 'i' in Kiddy -->
-          <g class="logo-cap" transform="translate(170,8)">
-            <polygon points="0,-8 20,0 0,7 -20,0" fill="#0A4FAF"/>
-            <polygon points="0,-8 20,0 0,7" fill="#2A7BE6" opacity="0.45"/>
-            <rect x="-6" y="6" width="12" height="4" rx="1.5" fill="#083E86"/>
-            <line x1="20" y1="0" x2="24" y2="14" stroke="#FF6F8A" stroke-width="1.8" stroke-linecap="round"/>
-            <circle cx="24.5" cy="15.5" r="2.6" fill="#FF6F8A"/>
-            <circle cx="0" cy="0" r="2.2" fill="#F5C542"/>
-          </g>
-
-          <!-- Kiddy Bunny: waving graduate with rosy cheeks and a tiny backpack -->
-          <g class="logo-bunny" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
-            <!-- long ears -->
-            <ellipse cx="315" cy="19" rx="7" ry="17" transform="rotate(-13 315 19)" fill="#FFF8EE" stroke="#E8D6C7" stroke-width="1.5"/>
-            <ellipse cx="330" cy="18" rx="7" ry="18" transform="rotate(9 330 18)" fill="#FFF8EE" stroke="#E8D6C7" stroke-width="1.5"/>
-            <ellipse cx="315" cy="20" rx="3" ry="11" transform="rotate(-13 315 20)" fill="#FFB3BF"/>
-            <ellipse cx="330" cy="19" rx="3" ry="12" transform="rotate(9 330 19)" fill="#FFB3BF"/>
-            <!-- waving paw -->
-            <path d="M340 46 Q351 39 351 29" fill="none" stroke="#FFF8EE" stroke-width="8"/>
-            <path d="M340 46 Q351 39 351 29" fill="none" stroke="#E8D6C7" stroke-width="1.5"/>
-            <circle cx="352" cy="27" r="4" fill="#FFF8EE" stroke="#E8D6C7" stroke-width="1.4"/>
-            <path d="M349 25l-2-3m5 2v-4m3 5 2-3" fill="none" stroke="#E8D6C7" stroke-width="1.4"/>
-            <!-- backpack -->
-            <rect x="300" y="39" width="11" height="17" rx="5" fill="#0052B4"/>
-            <path d="M310 43q4 4 1 10" fill="none" stroke="#2A7BE6" stroke-width="2"/>
-            <circle cx="306" cy="47" r="1.2" fill="#F5C542"/>
-            <!-- round bunny face -->
-            <ellipse cx="324" cy="42" rx="17" ry="16" fill="#FFF8EE" stroke="#E8D6C7" stroke-width="1.5"/>
-            <circle cx="318" cy="42" r="1.5" fill="#35445B"/>
-            <circle cx="330" cy="42" r="1.5" fill="#35445B"/>
-            <ellipse cx="314" cy="47" rx="3" ry="1.8" fill="#FF9CAD" opacity=".8"/>
-            <ellipse cx="334" cy="47" rx="3" ry="1.8" fill="#FF9CAD" opacity=".8"/>
-            <path d="M322 46q2-2 4 0l-2 2z" fill="#FF6F8A"/>
-            <path d="M322 49q2 3 4 0" fill="none" stroke="#8A5A63" stroke-width="1"/>
-            <!-- tiny mortarboard -->
-            <path d="M306 27l18-7 18 7-18 7z" fill="#0052B4" stroke="#003F8A" stroke-width="1"/>
-            <path d="M311 30v5q13 7 26 0v-5" fill="#1E6FE0"/>
-            <path d="M342 27v9" stroke="#FF5C77" stroke-width="1.5"/>
-            <circle cx="342" cy="37" r="2" fill="#FF5C77"/>
-            <!-- little body and waving free paw -->
-            <path d="M312 56q12-9 24 0l2 10h-29z" fill="#4A95EF" stroke="#2A70C2" stroke-width="1.5"/>
-            <ellipse cx="318" cy="63" rx="5" ry="3" fill="#FFF8EE"/>
-            <ellipse cx="333" cy="63" rx="5" ry="3" fill="#FFF8EE"/>
-          </g>
-
-          <!-- shooting star swoosh + slogan -->
-          <g class="logo-swoosh">
-            <path d="M40,68 C100,82 210,82 292,61" fill="none" stroke="#F5C542" stroke-width="3.2" stroke-linecap="round"/>
-            <path d="M287,57 L301,60 L291,68 L293,62 Z" fill="#F5C542" class="swoosh-star"/>
-            <text x="164" y="82" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="10.5" fill="#D79A00" letter-spacing="2.2">LEARN • PLAY • GROW</text>
-          </g>
+        <svg class="logo-icon" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+          <rect x="3" y="3" width="74" height="74" rx="25" fill="#17243B"/>
+          <path d="M22 29C16 8 24 7 31 27M47 27C53 7 64 9 57 31" fill="#FFF9EE" stroke="#FFF9EE" stroke-width="3" stroke-linecap="round"/>
+          <path d="M25 23C22 12 25 12 29 25M50 25C54 13 58 15 54 27" fill="none" stroke="#FF8FA5" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="41" cy="46" rx="25" ry="22" fill="#FFF9EE"/>
+          <ellipse cx="30" cy="49" rx="4" ry="2.6" fill="#FF8FA5"/><ellipse cx="52" cy="49" rx="4" ry="2.6" fill="#FF8FA5"/>
+          <circle cx="34" cy="42" r="2.4" fill="#17243B"/><circle cx="48" cy="42" r="2.4" fill="#17243B"/>
+          <path d="M39 48q2-3 4 0l-2 3z" fill="#FF5C77"/><path d="M39 53q2 3 4 0" fill="none" stroke="#17243B" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M17 29 41 20 64 29 41 39z" fill="#1769D2"/><path d="M28 34v5q13 8 26 0v-5" fill="#0052B4"/>
+          <circle cx="41" cy="29" r="3" fill="#F5C542"/><path d="M63 29v11" stroke="#FF5C77" stroke-width="2.5"/><circle cx="63" cy="42" r="3" fill="#FF5C77"/>
+          <path d="M9 56c5 9 11 13 18 15" fill="none" stroke="#F5C542" stroke-width="2.5" stroke-linecap="round"/><path d="m12 53 1 5 5-2" fill="#F5C542"/>
         </svg>
+        <span class="logo-lockup"><span class="logo-word"><span class="logo-word-nna">Nna</span><span class="logo-word-kiddy">Kiddy</span></span><span class="logo-tagline">LITTLE STEPS, BIG DREAMS</span></span>
       </div>
     </a>
 
@@ -556,19 +479,19 @@
           </div>
           <div class="playground-mascot-tip">
             <span class="tip-bunny">🐰</span>
-            <p>Mẹo: Bấm play để xem hành trình khám phá 5 hòn đảo cùng các bạn nhỏ nha!</p>
+            <p>Bật âm thanh, xem Kiddy Bunny học từ mới, nghe, đọc, viết rồi chơi nhé!</p>
           </div>
         </div>
 
         <div class="community-video-wrap">
-          <video class="community-video" controls playsinline muted preload="metadata">
+          <video class="community-video" controls playsinline preload="metadata">
             <source src="assets/community-intro.mp4" type="video/mp4">
             Trình duyệt chưa hỗ trợ video. <a href="assets/community-intro.mp4">Tải video giới thiệu</a>.
           </video>
           <div class="community-video-copy">
             <span class="community-kicker">🎬 VIDEO GIỚI THIỆU</span>
-            <h3>NnaKiddy · Học vui mỗi ngày</h3>
-            <p>Cùng bé khám phá 5 chặng học, luyện nghe, đọc, viết và chơi để tự tin tiến gần hơn đến Pre-IELTS.</p>
+            <h3>NnaKiddy · Học vui rộn ràng</h3>
+            <p>Sáu cảnh vui nhộn, nhạc nền và hiệu ứng âm thanh đưa bé qua từ vựng, nghe, đọc, viết đến trò chơi cùng Kiddy Bunny.</p>
             <a class="btn btn-secondary" href="#adventure-map">Bắt đầu khám phá <span class="arrow">→</span></a>
           </div>
         </div>
@@ -660,7 +583,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <div class="footer-logo">NnaKiddy</div>
+        <div class="footer-logo"><span>Nna</span><span>Kiddy</span></div>
         <p class="footer-slogan">LEARN • PLAY • GROW</p>
         <p class="footer-note">Nền tảng luyện Pre-IELTS / IELTS cho trẻ 6–12 tuổi.</p>
       </div>
@@ -713,4 +636,3 @@
   <script src="js/main.js"></script>
 </body>
 </html>
-

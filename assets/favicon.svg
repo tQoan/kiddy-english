@@ -1,20 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#FFF0F3"/>
-  <g stroke="#ECDCC8" stroke-width="1.5">
-    <ellipse cx="22" cy="18" rx="6" ry="13" fill="#FFF9F2" transform="rotate(-12 22 18)"/>
-    <ellipse cx="42" cy="18" rx="6" ry="13" fill="#FFF9F2" transform="rotate(12 42 18)"/>
-  </g>
-  <ellipse cx="22" cy="19" rx="3" ry="9" fill="#FFB7C5"/>
-  <ellipse cx="42" cy="19" rx="3" ry="9" fill="#FFB7C5"/>
-  <ellipse cx="32" cy="40" rx="19" ry="17" fill="#FFF9F2" stroke="#ECDCC8" stroke-width="1.5"/>
-  <circle cx="25" cy="38" r="2.5" fill="#3D2C2C"/>
-  <circle cx="39" cy="38" r="2.5" fill="#3D2C2C"/>
-  <ellipse cx="18" cy="44" rx="4" ry="2.5" fill="#FF9EB2"/>
-  <ellipse cx="46" cy="44" rx="4" ry="2.5" fill="#FF9EB2"/>
-  <ellipse cx="32" cy="44" rx="3" ry="2" fill="#FF9AAA"/>
-  <path d="M29 49 Q32 52 35 49" fill="none" stroke="#C9A89A" stroke-width="1.5" stroke-linecap="round"/>
-  <polygon points="32,14 47,20 32,26 17,20" fill="#0A4FAF"/>
-  <rect x="28" y="24" width="8" height="3" rx="1" fill="#083E86"/>
-  <line x1="47" y1="20" x2="51" y2="31" stroke="#FF5C77" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="51" cy="33" r="2.5" fill="#FF5C77"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+ <rect x="3" y="3" width="74" height="74" rx="25" fill="#17243B"/>
+ <path d="M22 29C16 8 24 7 31 27M47 27C53 7 64 9 57 31" fill="#FFF9EE" stroke="#FFF9EE" stroke-width="3" stroke-linecap="round"/>
+ <path d="M25 23C22 12 25 12 29 25M50 25C54 13 58 15 54 27" fill="none" stroke="#FF8FA5" stroke-width="4" stroke-linecap="round"/>
+ <ellipse cx="41" cy="46" rx="25" ry="22" fill="#FFF9EE"/>
+ <ellipse cx="30" cy="49" rx="4" ry="2.6" fill="#FF8FA5"/><ellipse cx="52" cy="49" rx="4" ry="2.6" fill="#FF8FA5"/>
+ <circle cx="34" cy="42" r="2.4" fill="#17243B"/><circle cx="48" cy="42" r="2.4" fill="#17243B"/>
+ <path d="M39 48q2-3 4 0l-2 3z" fill="#FF5C77"/><path d="M39 53q2 3 4 0" fill="none" stroke="#17243B" stroke-width="1.5" stroke-linecap="round"/>
+ <path d="M17 29 41 20 64 29 41 39z" fill="#1769D2"/><path d="M28 34v5q13 8 26 0v-5" fill="#0052B4"/>
+ <circle cx="41" cy="29" r="3" fill="#F5C542"/><path d="M63 29v11" stroke="#FF5C77" stroke-width="2.5"/><circle cx="63" cy="42" r="3" fill="#FF5C77"/>
+ <path d="M9 56c5 9 11 13 18 15" fill="none" stroke="#F5C542" stroke-width="2.5" stroke-linecap="round"/><path d="m12 53 1 5 5-2" fill="#F5C542"/>
 </svg>
