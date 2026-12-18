@@ -410,6 +410,19 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // Let children tap Kiddy Bunny for a quick greeting animation.
+  const mascotTap = document.querySelector('.mascot-tap');
+  if (mascotTap) {
+    let bounceReset;
+    mascotTap.addEventListener('click', () => {
+      clearTimeout(bounceReset);
+      mascotTap.classList.remove('is-bouncing');
+      void mascotTap.offsetWidth;
+      mascotTap.classList.add('is-bouncing');
+      bounceReset = setTimeout(() => mascotTap.classList.remove('is-bouncing'), 900);
+    });
+  }
+
   // -------------------- Bunny pop on click --------------------
   if (window.matchMedia('(pointer: fine)').matches) {
     document.addEventListener('pointerdown', (e) => {
