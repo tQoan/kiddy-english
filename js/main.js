@@ -140,12 +140,44 @@
 
   // -------------------- Intro video plays when scrolled into view --------------------
   const introVideo = document.querySelector('.community-video');
+  const soundPrompt = document.querySelector('.video-audio-prompt');
   if (introVideo && 'IntersectionObserver' in window) {
-    const watcher = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) {
-        introVideo.play().catch(() => {});
-        watcher.disconnect();
+    let videoInView = false;
+    const tryPlayIntro = async () => {
+      if (!videoInView || !introVideo.paused) return;
+      introVideo.muted = false;
+      try {
+        await introVideo.play();
+        if (!videoInView) introVideo.pause();
+        if (soundPrompt) soundPrompt.hidden = introVideo.muted;
+      } catch (error) {
+        if (!videoInView || !error || error.name !== 'NotAllowedError') return;
+        // Try muted playback, then offer a one-tap sound control when the browser blocks audio.
+        introVideo.muted = true;
+        try {
+          await introVideo.play();
+          if (soundPrompt) soundPrompt.hidden = false;
+        } catch (_) {
+          if (soundPrompt) soundPrompt.hidden = true;
+        }
       }
+    };
+    if (soundPrompt) soundPrompt.addEventListener('click', () => {
+      introVideo.muted = false;
+      introVideo.volume = 1;
+      introVideo.play().then(() => { soundPrompt.hidden = true; }).catch(() => {
+        introVideo.muted = true;
+      });
+    });
+    introVideo.addEventListener('volumechange', () => {
+      if (!introVideo.muted && soundPrompt) soundPrompt.hidden = true;
+    });
+    const watcher = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        videoInView = entry.isIntersecting && entry.intersectionRatio >= 0.35;
+        if (videoInView) tryPlayIntro();
+        else introVideo.pause();
+      });
     }, { threshold: 0.35 });
     watcher.observe(introVideo);
   }
