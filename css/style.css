@@ -1573,10 +1573,10 @@ ul, ol { list-style: none; }
 .home-page .hero-journey span { display: inline-flex; align-items: center; gap: 4px; }
 .home-page .hero-journey i { display: grid; place-items: center; width: 19px; height: 19px; border-radius: 50%; background: var(--club-ink); color: white; font-size: .55rem; font-style: normal; }
 @media (max-width: 680px) {
-  .home-page .hero-visual { margin: 8px 6px; padding: 14px 12px 12px; border-radius: 26px 26px 26px 10px; box-shadow: 5px 5px 0 var(--club-ink); }
+  .home-page .hero-visual { width: calc(100% - 12px); margin: 8px auto 12px; padding: 14px 12px 12px; border-radius: 26px 26px 26px 10px; box-shadow: 5px 5px 0 var(--club-ink); transform: none; }
   .home-page .hero-scene-brand, .home-page .hero-scene-count { min-height: 29px; padding-inline: 9px; font-size: .56rem; }
   .home-page .mascot-stage { width: 100%; padding: 8px 0 0; }
-  .home-page .mascot-tap { width: min(100%, 340px); margin-inline: auto; }
+  .home-page .mascot-tap { width: min(86vw, 360px); margin-inline: auto; }
   .home-page .learning-chip { display: none; }
   .home-page .stage-spark-one { top: 12%; right: 8%; }
   .home-page .stage-spark-two { bottom: 17%; left: 8%; }
@@ -1587,4 +1587,15 @@ ul, ol { list-style: none; }
   .home-page .hero-journey > b { display: none; }
   .home-page .hero-journey span { flex-direction: column; gap: 3px; white-space: nowrap; }
   .home-page .hero-journey i { width: 17px; height: 17px; font-size: .48rem; }
+}
+@media (max-width: 760px) {
+  .home-page .learning-chip { display: none; }
+  .home-page .mascot-stage { width: 100%; }
+  .home-page .mascot-bubble { position: relative; inset: auto; display: flex; width: fit-content; margin: 0 auto 8px; animation: none; }
+  .home-page .mascot-bubble::after { display: none; }
+}
+@media (max-width: 400px) {
+  .home-page .hero-scene-brand { gap: 5px; padding-inline: 7px; font-size: .49rem; letter-spacing: .05em; }
+  .home-page .hero-scene-count { gap: 5px; padding-inline: 7px; font-size: .52rem; }
+  .home-page .hero-journey { font-size: .43rem; }
 }
