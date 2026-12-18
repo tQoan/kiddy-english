@@ -2,6 +2,7 @@
    NnaKiddy - Design System
    =========================== */
 :root {
+  color-scheme: only light;
   --coral: #FF5C77;
   --coral-dark: #E94A66;
   --coral-soft: #FFE3E8;
