@@ -1532,7 +1532,7 @@ ul, ol { list-style: none; }
 @keyframes sparkleBurst { 0% { opacity: 0; scale: .2; rotate: -35deg; } 32%,68% { opacity: 1; scale: 1.15; rotate: 14deg; } 100% { opacity: 0; scale: .45; rotate: 35deg; } }
 @keyframes sparkleSide { 0%,100% { opacity: 0; scale: .3; } 38%,72% { opacity: 1; scale: 1.15; } }
 .home-page .learning-chip {
-  position: absolute; z-index: 4; display: inline-flex; align-items: center; gap: 8px; min-width: 132px;
+  position: absolute; z-index: 4; display: inline-flex; align-items: center; gap: 8px; min-width: 132px; pointer-events: none;
   padding: 9px 12px; border: 2px solid var(--club-ink); border-radius: 15px; background: #FFFEFA;
   color: var(--club-ink); box-shadow: 3px 3px 0 var(--club-ink);
   font: 800 .67rem/1.05 'Quicksand', sans-serif; letter-spacing: .06em;
@@ -1543,11 +1543,11 @@ ul, ol { list-style: none; }
 .home-page .chip-words { top: 18%; left: -1%; }
 .home-page .chip-listen { top: 22%; right: -1%; animation-delay: .7s; }
 .home-page .chip-listen > b { background: #FFDDE4; color: var(--coral-dark); }
-.home-page .stage-spark { position: absolute; z-index: 3; color: var(--yellow); font-size: 1.45rem; animation: twinkle 2.1s ease-in-out infinite; }
+.home-page .stage-spark { position: absolute; z-index: 3; color: var(--yellow); font-size: 1.45rem; pointer-events: none; animation: twinkle 2.1s ease-in-out infinite; }
 .home-page .stage-spark-one { top: 10%; right: 24%; }
 .home-page .stage-spark-two { bottom: 20%; left: 14%; color: var(--coral); animation-delay: .5s; }
 @keyframes chipFloat { 0%,100% { translate: 0 0; } 50% { translate: 0 -6px; } }
-.home-page .mascot-bubble { top: 2%; left: auto; right: 5%; padding: 10px 15px; border: 2px solid var(--club-ink); border-radius: 15px 15px 4px 15px; box-shadow: 3px 3px 0 var(--club-ink); }
+.home-page .mascot-bubble { top: 2%; left: auto; right: 5%; padding: 10px 15px; border: 2px solid var(--club-ink); border-radius: 15px 15px 4px 15px; box-shadow: 3px 3px 0 var(--club-ink); appearance: none; color: var(--club-ink); font: inherit; cursor: pointer; }
 .home-page .mascot-bubble::after { right: 20px; bottom: -8px; width: 14px; height: 14px; border-right: 2px solid var(--club-ink); border-bottom: 2px solid var(--club-ink); box-shadow: none; }
 .home-page .bubble-text { font-size: .92rem; }
 .home-page .hero-journey {
@@ -1559,17 +1559,18 @@ ul, ol { list-style: none; }
 .home-page .hero-journey span { display: inline-flex; align-items: center; gap: 4px; }
 .home-page .hero-journey i { display: grid; place-items: center; width: 19px; height: 19px; border-radius: 50%; background: var(--club-ink); color: white; font-size: .55rem; font-style: normal; }
 @media (max-width: 680px) {
-  .home-page .hero-visual { padding: 14px 12px 12px; border-radius: 26px 26px 26px 10px; box-shadow: 5px 5px 0 var(--club-ink); }
+  .home-page .hero-visual { margin: 8px 6px; padding: 14px 12px 12px; border-radius: 26px 26px 26px 10px; box-shadow: 5px 5px 0 var(--club-ink); }
   .home-page .hero-scene-brand, .home-page .hero-scene-count { min-height: 29px; padding-inline: 9px; font-size: .56rem; }
-  .home-page .mascot-stage { padding: 8px 0 0; }
-  .home-page .learning-chip { min-width: 94px; gap: 5px; padding: 6px 7px; border-radius: 12px; font-size: .52rem; }
-  .home-page .learning-chip > b { width: 22px; height: 22px; flex-basis: 22px; border-radius: 7px; font-size: .82rem; }
-  .home-page .learning-chip small { font-size: .48rem; }
-  .home-page .chip-words { top: 14%; left: -2%; }
-  .home-page .chip-listen { top: 17%; right: -2%; }
-  .home-page .mascot-bubble { top: 1%; right: 1%; padding: 7px 9px; }
+  .home-page .mascot-stage { width: 100%; padding: 8px 0 0; }
+  .home-page .mascot-tap { width: min(100%, 340px); margin-inline: auto; }
+  .home-page .learning-chip { display: none; }
+  .home-page .stage-spark-one { top: 12%; right: 8%; }
+  .home-page .stage-spark-two { bottom: 17%; left: 8%; }
+  .home-page .mascot-bubble { position: relative; top: auto; right: auto; left: auto; width: fit-content; margin: 0 auto 8px; padding: 8px 12px; animation: none; }
+  .home-page .mascot-bubble::after { display: none; }
   .home-page .bubble-text { font-size: .73rem; }
-  .home-page .hero-journey { gap: 4px; padding-top: 9px; font-size: .49rem; letter-spacing: .02em; }
-  .home-page .hero-journey i { width: 16px; height: 16px; font-size: .48rem; }
-  .home-page .hero-journey > b { font-size: .65rem; }
+  .home-page .hero-journey { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; padding: 9px 0 0; font-size: .48rem; letter-spacing: 0; }
+  .home-page .hero-journey > b { display: none; }
+  .home-page .hero-journey span { flex-direction: column; gap: 3px; white-space: nowrap; }
+  .home-page .hero-journey i { width: 17px; height: 17px; font-size: .48rem; }
 }

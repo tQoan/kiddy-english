@@ -413,14 +413,17 @@
   // Let children tap Kiddy Bunny for a quick greeting animation.
   const mascotTap = document.querySelector('.mascot-tap');
   if (mascotTap) {
+    const mascotGreeting = document.querySelector('.mascot-bubble');
     let bounceReset;
-    mascotTap.addEventListener('click', () => {
+    const playBunnyGreeting = () => {
       clearTimeout(bounceReset);
       mascotTap.classList.remove('is-bouncing');
       void mascotTap.offsetWidth;
       mascotTap.classList.add('is-bouncing');
       bounceReset = setTimeout(() => mascotTap.classList.remove('is-bouncing'), 900);
-    });
+    };
+    mascotTap.addEventListener('click', playBunnyGreeting);
+    if (mascotGreeting) mascotGreeting.addEventListener('click', playBunnyGreeting);
   }
 
   // -------------------- Bunny pop on click --------------------
