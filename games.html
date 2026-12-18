@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chơi mini-game tiếng Anh vui nhộn cùng Kiddy Bunny tại NnaKiddy.">
+  <title>Mini-Games cùng Kiddy Bunny | NnaKiddy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="games-page">
+  <header class="site-header">
+    <a class="games-brand" href="index.html#home" aria-label="NnaKiddy về trang đầu">
+      <img src="assets/favicon.svg" alt="" width="48" height="48">
+      <span><b>Nna</b><strong>Kiddy</strong></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Menu chính">
+      <a class="nav-link" href="index.html#adventure-map">Adventure Map</a>
+      <a class="nav-link" href="index.html#skills">Lessons</a>
+      <a class="nav-link" href="games.html" aria-current="page">Games</a>
+      <a class="nav-link" href="index.html#parents">For Parents</a>
+    </nav>
+    <div class="header-right">
+      <a class="btn btn-primary btn-small header-cta" href="index.html#register">Đăng ký học</a>
+    </div>
+  </header>
+
+  <main class="games-main">
+    <section class="games-hero section-inner" aria-labelledby="games-heading">
+      <p class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span>LEARN • PLAY • GROW</p>
+      <h1 class="section-title" id="games-heading">Cùng Kiddy Bunny <span class="text-coral">chơi và học!</span></h1>
+      <p class="section-desc">Chọn trò chơi yêu thích để ôn từ vựng tiếng Anh thật vui nhé!</p>
+
+      <div class="game-choice-grid">
+        <article class="game-choice-card game-choice-pink">
+          <div class="game-choice-icon">🧩</div>
+          <p class="game-choice-tag">SẮP XẾP CHỮ</p>
+          <h2>Word Scramble</h2>
+          <p>Ghép các chữ cái thành từ tiếng Anh đúng nghĩa.</p>
+          <button class="btn btn-primary" type="button" data-open-game="scramble">Chơi ngay <span>→</span></button>
+        </article>
+        <article class="game-choice-card game-choice-yellow">
+          <div class="game-choice-icon">🃏</div>
+          <p class="game-choice-tag">LẬT THẺ TỪ VỰNG</p>
+          <h2>Flashcard</h2>
+          <p>Xem từ mới, lật thẻ để khám phá nghĩa và nghe phát âm.</p>
+          <button class="btn btn-primary" type="button" data-open-game="flashcard">Chơi ngay <span>→</span></button>
+        </article>
+        <article class="game-choice-card game-choice-blue">
+          <div class="game-choice-icon">🎧</div>
+          <p class="game-choice-tag">NGHE VÀ CHỌN</p>
+          <h2>Nghe chọn từ</h2>
+          <p>Lắng nghe phát âm rồi chọn từ bé vừa nghe thấy.</p>
+          <button class="btn btn-primary" type="button" data-open-game="listen">Chơi ngay <span>→</span></button>
+        </article>
+      </div>
+      <a class="games-home-link" href="index.html#adventure-map">← Quay lại Adventure Map</a>
+    </section>
+  </main>
+
+  <footer class="games-footer">
+    <span>NnaKiddy</span> · LEARN • PLAY • GROW · Học mỗi ngày một chút! ✨
+  </footer>
+
+  <div class="modal game-modal" id="game-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="game-modal-title">
+    <div class="modal-backdrop" id="game-backdrop"></div>
+    <div class="modal-card game-modal-card">
+      <button class="modal-close" id="game-close" aria-label="Đóng">×</button>
+      <h2 class="modal-title" id="game-modal-title">Trò chơi</h2>
+      <div id="game-content"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
