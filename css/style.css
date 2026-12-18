@@ -1467,6 +1467,8 @@ ul, ol { list-style: none; }
   .home-page .logo-mark { gap: 8px; }
   .home-page .logo-word { font-size: 27px; }
   .home-page .logo-tagline { font-size: 7px; letter-spacing: .12em; }
+  .home-page .logo-icon { translate: 0 -2px; }
+  .home-page .logo-lockup { translate: 0 1px; }
 }
 
 /* Hero illustration: a learning-club card that matches the site's playful panels. */
