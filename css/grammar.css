@@ -29,6 +29,7 @@
 .grammar-sidebar h2 { font: 700 1.55rem/1.2 'Fredoka', sans-serif; }
 .grammar-progress { margin: 6px 0 14px; color: #4b5870; font-size: .85rem; font-weight: 700; }
 .tense-list { display: grid; gap: 8px; }
+.tense-picker summary { display: none; }
 .tense-list button, .quiz-option {
   text-align: left; border: 2px solid #18243b; border-radius: 13px; padding: 11px 12px;
   background: #fff9ee; color: #18243b; font: 700 .95rem/1.35 'Quicksand', sans-serif; cursor: pointer;
@@ -60,6 +61,7 @@
 .quiz-feedback { margin-top: 10px; font-weight: 700; }
 .quiz-action { margin-top: 12px; }
 .grammar-next-lesson { margin-top: 20px; }
+.formula-key { line-height: 1.5; }
 .grammar-quiz [hidden] { display: none !important; }
 .grammar-lesson { scroll-margin-top: 90px; }
 .grammar-page button:focus-visible, .grammar-page a:focus-visible, .resources-page a:focus-visible { outline: 3px solid #0052b4; outline-offset: 3px; }
@@ -68,6 +70,11 @@
   .grammar-feature .btn { margin-left: 0; }
   .grammar-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .tense-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tense-picker summary {
+    display: list-item; cursor: pointer; padding: 10px 12px; margin-bottom: 8px;
+    border: 2px solid #18243b; border-radius: 12px; background: #a8dfff; font-weight: 700;
+  }
+  .tense-picker summary span { display: block; margin-left: 16px; font-size: .85rem; }
   .grammar-hero-inner { grid-template-columns: minmax(0, 1fr) 80px; gap: 12px; }
   .grammar-hero-art { width: 74px; height: 78px; border-radius: 15px; }
   .grammar-hero-art b { font-size: 2rem; }

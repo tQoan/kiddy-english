@@ -36,7 +36,7 @@
         <div>
           <a class="grammar-breadcrumb" href="resources.html">← Kho học liệu</a>
           <p class="resource-eyebrow"><span></span> GRAMMAR CLUB</p>
-          <h1>Khám phá <em>các thì</em></h1>
+          <h1>Khám phá <em>12 thì</em></h1>
           <p>Học từng chút một cùng Bunny. Xem công thức, đọc ví dụ và luyện tập ngay sau mỗi bài.</p>
         </div>
         <div class="grammar-hero-art" aria-hidden="true"><span>✦</span><b>Aa</b><i>✓</i></div>
@@ -46,7 +46,10 @@
       <aside class="grammar-sidebar" aria-label="Danh sách bài học">
         <h2>Chọn bài học</h2>
         <p id="grammar-progress" class="grammar-progress" aria-live="polite"></p>
-        <div id="tense-list" class="tense-list"></div>
+        <details class="tense-picker" id="tense-picker" open>
+          <summary>Chọn thì <span id="current-tense"></span></summary>
+          <div id="tense-list" class="tense-list"></div>
+        </details>
       </aside>
       <article class="grammar-lesson" id="grammar-lesson" aria-labelledby="lesson-title">
         <p class="resource-eyebrow" id="lesson-number"></p>
@@ -59,7 +62,7 @@
         </section>
         <section class="lesson-section">
           <h3>02 · Công thức</h3>
-          <p class="formula-key">S = chủ ngữ · V = động từ nguyên mẫu</p>
+          <p class="formula-key">S = chủ ngữ · V = động từ nguyên mẫu · V2 = dạng quá khứ · V3 = phân từ quá khứ</p>
           <div class="formula-list" id="formula-list"></div>
           <p class="lesson-note" id="lesson-note"></p>
         </section>

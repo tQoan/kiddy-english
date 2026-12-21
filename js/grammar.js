@@ -85,8 +85,100 @@
         ['Have you ever ___ a rainbow?', ['seen', 'saw', 'see'], 0, 'V3 của see là seen.'],
         ['I have lived here ___ three years.', ['since', 'ago', 'for'], 2, 'For đi với một khoảng thời gian.']
       ]
+    },
+    {
+      id: 'present-perfect-continuous', name: 'Hiện tại hoàn thành tiếp diễn', english: 'Present Perfect Continuous',
+      intro: 'Nói về việc bắt đầu trong quá khứ và kéo dài đến hiện tại hoặc vừa mới dừng.',
+      use: 'Nhấn mạnh quá trình hoặc thời gian một việc đã diễn ra, ví dụ bé đã luyện đọc được một giờ.',
+      cues: 'Hay gặp · for, since, all morning, lately',
+      formulas: [['Khẳng định', 'S + have/has been + V-ing'], ['Phủ định', 'S + have/has not been + V-ing'], ['Câu hỏi', 'Have/Has + S + been + V-ing?']],
+      note: 'He/she/it đi với has been, các chủ ngữ khác đi với have been. Since chỉ mốc bắt đầu, for chỉ khoảng thời gian.',
+      examples: [['I have been reading for an hour.', 'Mình đã đọc sách được một giờ rồi.'], ['Has she been practicing?', 'Bạn ấy có đang luyện tập từ nãy đến giờ không?']],
+      quiz: [
+        ['She has been ___ a story.', ['read', 'reading', 'reads'], 1, 'Sau has been dùng V-ing.'],
+        ['They ___ been playing since noon.', ['have', 'has', 'are'], 0, 'They đi với have been.'],
+        ['He has been drawing ___ two hours.', ['since', 'for', 'ago'], 1, 'For đi với một khoảng thời gian.']
+      ]
+    },
+    {
+      id: 'past-perfect', name: 'Quá khứ hoàn thành', english: 'Past Perfect',
+      intro: 'Nói về một việc đã xảy ra trước một việc khác trong quá khứ.',
+      use: 'Dùng để làm rõ việc nào đã xảy ra trước khi kể hai sự việc trong quá khứ.',
+      cues: 'Hay gặp · before, after, by the time',
+      formulas: [['Khẳng định', 'S + had + V3'], ['Phủ định', 'S + had not + V3'], ['Câu hỏi', 'Had + S + V3?']],
+      note: 'Had dùng cho mọi chủ ngữ. V3 là phân từ quá khứ, như go → gone hoặc finish → finished.',
+      examples: [['We had eaten before the lesson started.', 'Chúng mình đã ăn trước khi buổi học bắt đầu.'], ['Had he left before you arrived?', 'Bạn ấy đã rời đi trước khi em đến phải không?']],
+      quiz: [
+        ['She had ___ her homework before dinner.', ['finish', 'finished', 'finishing'], 1, 'Sau had dùng V3, ở đây là finished.'],
+        ['They ___ gone home before it rained.', ['have', 'has', 'had'], 2, 'Had đi với mọi chủ ngữ trong thì này.'],
+        ['Had he ___ the book before class?', ['read', 'reads', 'reading'], 0, 'V3 của read có cùng cách viết là read.']
+      ]
+    },
+    {
+      id: 'past-perfect-continuous', name: 'Quá khứ hoàn thành tiếp diễn', english: 'Past Perfect Continuous',
+      intro: 'Nhấn mạnh một việc đã diễn ra liên tục trước một mốc trong quá khứ.',
+      use: 'Dùng khi muốn nói một hành động đã kéo dài bao lâu trước khi một việc khác xảy ra.',
+      cues: 'Hay gặp · for, since, before, when',
+      formulas: [['Khẳng định', 'S + had been + V-ing'], ['Phủ định', 'S + had not been + V-ing'], ['Câu hỏi', 'Had + S + been + V-ing?']],
+      note: 'Had been dùng cho mọi chủ ngữ. Thì này nhấn mạnh quá trình trước một mốc quá khứ.',
+      examples: [['I had been studying for an hour when Mum called.', 'Mình đã học được một giờ thì mẹ gọi.'], ['Had they been waiting long?', 'Các bạn ấy đã đợi lâu chưa?']],
+      quiz: [
+        ['He had been ___ before the race.', ['run', 'running', 'runs'], 1, 'Sau had been dùng V-ing.'],
+        ['We ___ been waiting for ten minutes when the bus came.', ['had', 'have', 'are'], 0, 'Dùng had been trước mốc quá khứ.'],
+        ['Had she been ___ all morning?', ['painted', 'paint', 'painting'], 2, 'Sau had been dùng painting.']
+      ]
+    },
+    {
+      id: 'future-continuous', name: 'Tương lai tiếp diễn', english: 'Future Continuous',
+      intro: 'Nói về một việc sẽ đang diễn ra tại một thời điểm trong tương lai.',
+      use: 'Dùng để hình dung hành động đang diễn ra ở một mốc tương lai, chẳng hạn lúc 8 giờ tối mai.',
+      cues: 'Hay gặp · at this time tomorrow, at 8 tomorrow',
+      formulas: [['Khẳng định', 'S + will be + V-ing'], ['Phủ định', 'S + will not be + V-ing'], ['Câu hỏi', 'Will + S + be + V-ing?']],
+      note: 'Will be dùng cho mọi chủ ngữ. Sau will be dùng động từ thêm -ing.',
+      examples: [['I will be reading at 8 tonight.', 'Lúc 8 giờ tối nay mình sẽ đang đọc sách.'], ['Will you be studying tomorrow morning?', 'Sáng mai em sẽ đang học phải không?']],
+      quiz: [
+        ['She will be ___ at 7 tomorrow.', ['sleep', 'sleeping', 'slept'], 1, 'Sau will be dùng V-ing.'],
+        ['They ___ be playing at noon tomorrow.', ['will', 'are', 'did'], 0, 'Tương lai tiếp diễn dùng will be.'],
+        ['Will you ___ listening at 9?', ['been', 'is', 'be'], 2, 'Câu hỏi dùng Will + S + be + V-ing.']
+      ]
+    },
+    {
+      id: 'future-perfect', name: 'Tương lai hoàn thành', english: 'Future Perfect',
+      intro: 'Nói về việc sẽ hoàn tất trước một mốc trong tương lai.',
+      use: 'Dùng để nói một việc sẽ xong trước hoặc chậm nhất vào một thời điểm tương lai.',
+      cues: 'Hay gặp · by tomorrow, by next week, by the time',
+      formulas: [['Khẳng định', 'S + will have + V3'], ['Phủ định', 'S + will not have + V3'], ['Câu hỏi', 'Will + S + have + V3?']],
+      note: 'Sau will have dùng V3. By trước một mốc thời gian có nghĩa là chậm nhất vào mốc đó.',
+      examples: [['We will have finished by Friday.', 'Chúng mình sẽ làm xong chậm nhất vào thứ Sáu.'], ['Will she have arrived by noon?', 'Bạn ấy sẽ đến trước hoặc vào buổi trưa chứ?']],
+      quiz: [
+        ['He will have ___ the book by Monday.', ['read', 'reads', 'reading'], 0, 'V3 của read có cùng cách viết là read.'],
+        ['They will ___ finished by noon.', ['be', 'have', 'has'], 1, 'Dùng will have + V3.'],
+        ['Will you have ___ your work by 5?', ['do', 'doing', 'done'], 2, 'V3 của do là done.']
+      ]
+    },
+    {
+      id: 'future-perfect-continuous', name: 'Tương lai hoàn thành tiếp diễn', english: 'Future Perfect Continuous',
+      intro: 'Nhấn mạnh một việc sẽ kéo dài được bao lâu tính đến một mốc tương lai.',
+      use: 'Dùng để nói về thời lượng của một hành động tính đến một thời điểm trong tương lai. Đây là bài mở rộng nâng cao.',
+      cues: 'Hay gặp · for, by then, by next year',
+      formulas: [['Khẳng định', 'S + will have been + V-ing'], ['Phủ định', 'S + will not have been + V-ing'], ['Câu hỏi', 'Will + S + have been + V-ing?']],
+      note: 'Thường dùng for để nói thời lượng tính đến mốc tương lai. Thì này ít gặp hơn trong giao tiếp cơ bản.',
+      examples: [['By June, I will have been learning English for a year.', 'Đến tháng Sáu, mình sẽ học tiếng Anh được một năm.'], ['Will she have been waiting for an hour by then?', 'Đến lúc đó, bạn ấy sẽ đợi được một giờ rồi phải không?']],
+      quiz: [
+        ['By 6, we will have been ___ for an hour.', ['study', 'studying', 'studied'], 1, 'Sau will have been dùng V-ing.'],
+        ['She will have ___ learning for a year by May.', ['been', 'be', 'is'], 0, 'Cấu trúc là will have been + V-ing.'],
+        ['Will they have been playing ___ two hours by then?', ['since', 'ago', 'for'], 2, 'For đi với khoảng thời gian.']
+      ]
     }
   ];
+
+  // Group lessons by time while keeping existing lesson IDs and saved progress.
+  const lessonOrder = [
+    'present-simple', 'present-continuous', 'present-perfect', 'present-perfect-continuous',
+    'past-simple', 'past-continuous', 'past-perfect', 'past-perfect-continuous',
+    'future-simple', 'future-continuous', 'future-perfect', 'future-perfect-continuous'
+  ];
+  lessons.sort((a, b) => lessonOrder.indexOf(a.id) - lessonOrder.indexOf(b.id));
 
   const byId = (id) => document.getElementById(id);
   const make = (tag, className, text) => {
@@ -104,6 +196,11 @@
   let current = 0;
   let question = 0;
   let score = 0;
+  const compact = window.matchMedia('(max-width: 760px)');
+  const picker = byId('tense-picker');
+  const syncPicker = () => { picker.open = !compact.matches; };
+  syncPicker();
+  compact.addEventListener('change', syncPicker);
 
   function renderList() {
     const list = byId('tense-list');
@@ -124,6 +221,8 @@
     question = 0;
     score = 0;
     const lesson = lessons[index];
+    byId('current-tense').textContent = lesson.name + ' · ' + lesson.english;
+    if (focus && compact.matches) picker.open = false;
     const url = new URL(location.href);
     url.searchParams.set('tense', lesson.id);
     history.replaceState(null, '', url);
