@@ -9,9 +9,15 @@
   const $ = (id) => document.getElementById(id);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
-  function goToCommunity() {
-    const el = $('community');
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  function openPractice(key) {
+    if (key === 'game') {
+      window.location.href = 'games.html';
+      return;
+    }
+    const el = $('practice');
+    if (!el) return;
+    document.dispatchEvent(new CustomEvent('nnakiddy:practice', { detail: key }));
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   // -------------------- Mobile nav --------------------
@@ -45,7 +51,7 @@
   });
 
   $$('.btn-skill[data-action="open-skill"]').forEach((btn) => {
-    btn.addEventListener('click', goToCommunity);
+    btn.addEventListener('click', () => openPractice(btn.dataset.skill));
   });
 
   // -------------------- Island map + modal --------------------
@@ -60,19 +66,19 @@
       icon: '🎧',
       tag: 'Đảo 2 • Listening',
       title: 'Đảo Nghe Hiểu',
-      msg: 'Bé sẽ nghe audio, chọn tranh đúng và xem transcript. Bấm "Bắt đầu học" để bắt đầu nhé!'
+      msg: 'Bé sẽ nghe từ và câu tiếng Anh, chọn đáp án rồi xem giải thích. Có thể nghe chậm hoặc hiện lời nghe.'
     },
     reading: {
       icon: '📖',
       tag: 'Đảo 3 • Reading',
       title: 'Đảo Đọc Truyện',
-      msg: 'Bé sẽ đọc truyện ngắn tiếng Anh, bấm vào từ khó để xem nghĩa. Bấm "Bắt đầu học" để bắt đầu nhé!'
+      msg: 'Bé sẽ đọc những đoạn truyện ngắn và tìm thông tin để trả lời 5 câu hỏi.'
     },
     writing: {
       icon: '✏️',
       tag: 'Đảo 4 • Writing',
       title: 'Đảo Chấm Viết',
-      msg: 'Bé sẽ viết 3–5 câu theo gợi ý và được chấm điểm. Bấm "Bắt đầu học" để bắt đầu nhé!'
+      msg: 'Bé sẽ ghép các từ thành câu tiếng Anh theo gợi ý và xem giải thích sau mỗi câu.'
     },
     game: {
       icon: '🎮',
@@ -106,6 +112,7 @@
     saveCurrent(key);
     applyIslandState(key);
     closeModal();
+    openPractice(key);
   }
 
   const modal = $('island-modal');
@@ -182,7 +189,7 @@
     watcher.observe(introVideo);
   }
 
-  // -------------------- Game sidebar --------------------
+  // -------------------- Mini games --------------------
   const gameModal = $('game-modal');
   const gameContent = $('game-content');
   const gameWords = [
@@ -423,7 +430,7 @@
   }
 
   // -------------------- Nav highlight on scroll --------------------
-  const sectionIds = ['adventure-map', 'skills', 'community', 'leaderboard', 'parents'];
+  const sectionIds = ['adventure-map', 'practice', 'skills', 'community', 'leaderboard', 'parents'];
   const navLinks = $$('.nav-link[href^="#"]');
   function onScroll() {
     let current = '';

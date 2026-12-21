@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/practice.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 <body class="home-page">
@@ -39,10 +40,10 @@
 
     <nav class="main-nav" id="main-nav" aria-label="Menu chính">
       <a class="nav-link" href="#adventure-map">Adventure Map</a>
-      <a class="nav-link" href="#skills">Lessons</a>
+      <a class="nav-link" href="#practice">Luyện tập</a>
       <a class="nav-link" href="#community" data-scroll="community">Community</a>
       <a class="nav-link" href="games.html">Games</a>
-      <a class="nav-link" href="#leaderboard">Leaderboard</a>
+      <a class="nav-link" href="#leaderboard">Tiến độ</a>
       <a class="nav-link" href="#parents">For Parents</a>
     </nav>
 
@@ -69,7 +70,7 @@
             <a class="btn btn-primary" href="#register" id="btn-explore">
               <span class="btn-icon">🐰</span> Tư vấn cho bé
             </a>
-            <a class="btn btn-secondary" href="#skills" id="btn-test">
+            <a class="btn btn-secondary" href="#adventure-map" id="btn-test">
               <span class="btn-icon">🧭</span> Xem các chặng học
             </a>
           </div>
@@ -297,8 +298,8 @@
             </g>
           </svg>
 
-          <div class="islands-track" role="list" aria-label="5 hòn đảo học tập">
-            <button class="island-node" role="listitem" data-island="vocab" data-status="ready" data-name="Đảo Từ Vựng" aria-label="Đảo Từ Vựng - sẵn sàng">
+          <div class="islands-track" role="group" aria-label="5 hòn đảo học tập">
+            <button class="island-node" type="button" data-island="vocab" data-status="ready" data-name="Đảo Từ Vựng" aria-label="Đảo Từ Vựng - sẵn sàng">
               <span class="island-badge ready">Sẵn sàng</span>
               <div class="island-icon-wrap">
                 <span class="island-glow"></span>
@@ -316,10 +317,10 @@
                 </svg>
               </div>
               <span class="island-name">Đảo Từ Vựng</span>
-              <span class="island-stars" aria-label="3 sao">⭐ ⭐ ⭐</span>
+              <span class="island-stars" aria-label="0 sao">☆ ☆ ☆</span>
             </button>
 
-            <button class="island-node" role="listitem" data-island="listening" data-status="ready" data-name="Đảo Nghe Hiểu" aria-label="Đảo Nghe Hiểu - sẵn sàng">
+            <button class="island-node" type="button" data-island="listening" data-status="ready" data-name="Đảo Nghe Hiểu" aria-label="Đảo Nghe Hiểu - sẵn sàng">
               <span class="island-badge ready">Sẵn sàng</span>
               <div class="island-icon-wrap">
                 <span class="island-glow"></span>
@@ -339,10 +340,10 @@
                 </svg>
               </div>
               <span class="island-name">Đảo Nghe Hiểu</span>
-              <span class="island-stars" aria-label="0 sao">⭐ ⭐ ⭐</span>
+              <span class="island-stars" aria-label="0 sao">☆ ☆ ☆</span>
             </button>
 
-            <button class="island-node" role="listitem" data-island="reading" data-status="ready" data-name="Đảo Đọc Truyện" aria-label="Đảo Đọc Truyện - sẵn sàng">
+            <button class="island-node" type="button" data-island="reading" data-status="ready" data-name="Đảo Đọc Truyện" aria-label="Đảo Đọc Truyện - sẵn sàng">
               <span class="island-badge ready">Sẵn sàng</span>
               <div class="island-icon-wrap">
                 <span class="island-glow"></span>
@@ -359,10 +360,10 @@
                 </svg>
               </div>
               <span class="island-name">Đảo Đọc Truyện</span>
-              <span class="island-stars" aria-label="0 sao">⭐ ⭐ ⭐</span>
+              <span class="island-stars" aria-label="0 sao">☆ ☆ ☆</span>
             </button>
 
-            <button class="island-node" role="listitem" data-island="writing" data-status="ready" data-name="Đảo Chấm Viết" aria-label="Đảo Chấm Viết - sẵn sàng">
+            <button class="island-node" type="button" data-island="writing" data-status="ready" data-name="Đảo Chấm Viết" aria-label="Đảo Chấm Viết - sẵn sàng">
               <span class="island-badge ready">Sẵn sàng</span>
               <div class="island-icon-wrap">
                 <span class="island-glow"></span>
@@ -379,10 +380,10 @@
                 </svg>
               </div>
               <span class="island-name">Đảo Chấm Viết</span>
-              <span class="island-stars" aria-label="0 sao">⭐ ⭐ ⭐</span>
+              <span class="island-stars" aria-label="0 sao">☆ ☆ ☆</span>
             </button>
 
-            <button class="island-node" role="listitem" data-island="game" data-status="ready" data-name="Vùng Đất Game" aria-label="Vùng Đất Game - sẵn sàng">
+            <button class="island-node" type="button" data-island="game" data-status="ready" data-name="Vùng Đất Game" aria-label="Vùng Đất Game - sẵn sàng">
               <span class="island-badge ready">Sẵn sàng</span>
               <div class="island-icon-wrap">
                 <span class="island-glow"></span>
@@ -401,12 +402,40 @@
                 </svg>
               </div>
               <span class="island-name">Vùng Đất Game</span>
-              <span class="island-stars" aria-label="0 sao">⭐ ⭐ ⭐</span>
+              <span class="island-stars">3 trò chơi</span>
             </button>
           </div>
         </div>
 
-        <p class="map-hint"><span class="hint-icon">💡</span> Nhấn vào một hòn đảo để xem thử thách. Bấm "Bắt đầu học" thì đảo đó hiện "Đang học".</p>
+        <p class="map-hint"><span class="hint-icon">💡</span> Chọn một hòn đảo để mở bài luyện tương ứng cùng Kiddy Bunny.</p>
+      </div>
+    </section>
+
+    <section class="practice-section" id="practice" aria-labelledby="practice-heading">
+      <div class="section-inner">
+        <p class="eyebrow center"><span class="eyebrow-dot"></span>PRACTICE STUDIO</p>
+        <h2 class="section-title" id="practice-heading">Góc luyện tập <span class="text-coral">cùng Bunny</span></h2>
+        <p class="section-desc">Mỗi bài gồm 5 câu ngắn. Bé chọn kỹ năng, xem gợi ý và ôn lại những câu còn khó.</p>
+        <div class="practice-layout">
+          <aside class="practice-stats" aria-label="Tiến độ trên thiết bị này">
+            <h3>Hành trình của bé</h3>
+            <div class="practice-stat"><span>⭐</span><div><strong id="practice-stars">0</strong><small>Sao đã nhận</small></div></div>
+            <div class="practice-stat"><span>🎯</span><div><strong id="practice-completed">0/4</strong><small>Kỹ năng đã hoàn thành</small></div></div>
+            <div class="practice-stat"><span>🔥</span><div><strong id="practice-streak">0</strong><small>Ngày học liên tiếp</small></div></div>
+            <p class="practice-storage-note">Tiến độ được lưu trên trình duyệt và thiết bị này.</p>
+          </aside>
+          <div class="practice-workspace">
+            <div class="practice-tabs" aria-label="Chọn bài luyện">
+              <button type="button" data-practice="review">Ôn hôm nay</button>
+              <button type="button" data-practice="vocab">Từ vựng</button>
+              <button type="button" data-practice="listening">Nghe</button>
+              <button type="button" data-practice="reading">Đọc</button>
+              <button type="button" data-practice="writing">Viết</button>
+            </div>
+            <div class="practice-panel" id="practice-panel" aria-live="polite"></div>
+            <noscript>Vui lòng bật JavaScript để sử dụng bài luyện tương tác.</noscript>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -426,31 +455,31 @@
     <section class="skills-section" id="skills" aria-labelledby="skills-heading">
       <div class="section-inner">
         <p class="eyebrow center"><span class="eyebrow-dot"></span>LEARN THROUGH PLAY</p>
-        <h2 class="section-title" id="skills-heading">Khám phá tiếng Anh qua <span class="text-coral">4 kỹ năng</span></h2>
+        <h2 class="section-title" id="skills-heading">Khám phá tiếng Anh qua <span class="text-coral">4 góc học tập</span></h2>
         <p class="section-desc">Nghe, đọc, viết và ôn từ vựng trong những hoạt động gần gũi với bé.</p>
 
         <div class="skills-grid">
           <article class="skill-card" id="card-listening">
             <div class="skill-icon-wrap bg-blue"><span class="skill-icon">🎧</span></div>
-            <div class="skill-top"><h3 class="skill-name">Listening</h3><span class="star-badge">⭐ 15</span></div>
-            <p class="skill-desc">Nghe audio vui nhộn, chọn tranh đúng và điền từ cần thiếu. Có chế độ nghe chậm 0.75x.</p>
-            <div class="skill-meta"><span class="meta-tag">🐢 Nghe chậm</span><span class="meta-tag">🖼️ Chọn tranh</span></div>
+            <div class="skill-top"><h3 class="skill-name">Listening</h3><span class="star-badge">5 câu</span></div>
+            <p class="skill-desc">Nghe từ và câu tiếng Anh, chọn đáp án và nghe lại ở tốc độ chậm.</p>
+            <div class="skill-meta"><span class="meta-tag">🐢 Nghe chậm</span><span class="meta-tag">🔊 Nghe lại</span></div>
             <button class="btn btn-skill btn-skill-blue" data-action="open-skill" data-skill="listening">Vào học nghe <span class="arrow">→</span></button>
           </article>
 
           <article class="skill-card" id="card-reading">
             <div class="skill-icon-wrap bg-pink"><span class="skill-icon">📖</span></div>
-            <div class="skill-top"><h3 class="skill-name">Reading</h3><span class="star-badge">⭐ 20</span></div>
-            <p class="skill-desc">Đọc truyện ngắn tiếng Anh, bấm vào từ khó để xem nghĩa và trả lời câu hỏi hiểu bài.</p>
-            <div class="skill-meta"><span class="meta-tag">📖 Truyện ngắn</span><span class="meta-tag">💡 Gợi ý</span></div>
+            <div class="skill-top"><h3 class="skill-name">Reading</h3><span class="star-badge">5 câu</span></div>
+            <p class="skill-desc">Đọc đoạn truyện ngắn và tìm thông tin để trả lời câu hỏi.</p>
+            <div class="skill-meta"><span class="meta-tag">📖 Truyện ngắn</span><span class="meta-tag">💡 Giải thích</span></div>
             <button class="btn btn-skill btn-skill-pink" data-action="open-skill" data-skill="reading">Vào đọc truyện <span class="arrow">→</span></button>
           </article>
 
           <article class="skill-card" id="card-writing">
             <div class="skill-icon-wrap bg-yellow"><span class="skill-icon">✏️</span></div>
-            <div class="skill-top"><h3 class="skill-name">Writing</h3><span class="star-badge">⭐ 25</span></div>
-            <p class="skill-desc">Viết 3–5 câu theo gợi ý, dùng Word Bank hỗ trợ và nhận điểm tự động ngay lập tức.</p>
-            <div class="skill-meta"><span class="meta-tag">📝 Word Bank</span><span class="meta-tag">✓ Chấm tự động</span></div>
+            <div class="skill-top"><h3 class="skill-name">Writing</h3><span class="star-badge">5 câu</span></div>
+            <p class="skill-desc">Ghép các từ thành câu tiếng Anh và xem giải thích sau mỗi lượt.</p>
+            <div class="skill-meta"><span class="meta-tag">📝 Ghép câu</span><span class="meta-tag">✓ Kiểm tra</span></div>
             <button class="btn btn-skill btn-skill-yellow" data-action="open-skill" data-skill="writing">Vào luyện viết <span class="arrow">→</span></button>
           </article>
 
@@ -507,7 +536,7 @@
             <div class="skill-icon-wrap bg-blue"><span class="skill-icon">🤝</span></div>
             <div class="skill-top"><h3 class="skill-name">Cộng đồng</h3></div>
             <p class="skill-desc">Các bạn nhỏ cùng học, cùng chia sẻ sao và cùng cổ vũ nhau leo lên bảng vàng mỗi tuần.</p>
-            <a class="btn btn-skill btn-skill-blue" href="#leaderboard">Xem bảng xếp hạng <span class="arrow">→</span></a>
+            <a class="btn btn-skill btn-skill-blue" href="#leaderboard">Xem tiến độ <span class="arrow">→</span></a>
           </article>
           <article class="skill-card">
             <div class="skill-icon-wrap bg-green"><span class="skill-icon">💬</span></div>
@@ -565,12 +594,11 @@
     <section class="trust-section" id="leaderboard">
       <div class="section-inner trust-grid">
         <div class="leaderboard-card">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>LEADERBOARD</p>
-          <h2 class="section-title left">Bảng vàng <span class="text-coral">tuần này</span></h2>
-          <p class="section-desc left">Học đều mỗi ngày để cùng thử Bunny leo top nhé!</p>
-          <ul class="leader-list" aria-label="Bảng xếp hạng">
-            <li class="leader-item top"><span class="rank">1</span><span class="leader-av">🦊</span><span class="leader-name">Linh Chi</span><span class="leader-stars">⭐ 210</span></li>
-            <li class="leader-item"><span class="rank">2</span><span class="leader-av">🐻</span><span class="leader-name">Gia Huy</span><span class="leader-stars">⭐ 95</span></li>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>LEARNING LOG</p>
+          <h2 class="section-title left">Nhật ký <span class="text-coral">7 ngày</span></h2>
+          <p class="section-desc left">Xem số sao bé nhận trong các ngày đã hoàn thành bài trên thiết bị này.</p>
+          <ul class="leader-list" id="practice-week-list" aria-label="Nhật ký học 7 ngày">
+            <li class="practice-muted">Chưa có bài hoàn thành trong 7 ngày qua.</li>
           </ul>
         </div>
         <div class="parents-card" id="parents">
@@ -602,7 +630,7 @@
         </div>
         <div class="footer-col">
           <p class="footer-head">Dành cho ba mẹ</p>
-          <a href="#parents">Theo dõi tiến độ</a>
+          <a href="#leaderboard">Theo dõi tiến độ</a>
           <a href="#parents">An toàn &amp; nội dung</a>
         </div>
         <div class="footer-col">
@@ -629,16 +657,8 @@
     </div>
   </div>
 
-  <div class="modal game-modal" id="game-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="game-modal-title">
-    <div class="modal-backdrop" id="game-backdrop"></div>
-    <div class="modal-card game-modal-card">
-      <button class="modal-close" id="game-close" aria-label="Đóng">×</button>
-      <h3 class="modal-title" id="game-modal-title">Trò chơi</h3>
-      <div id="game-content"></div>
-    </div>
-  </div>
-
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <script src="js/main.js"></script>
+  <script src="js/practice.js"></script>
 </body>
 </html>
