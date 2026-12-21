@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Học các thì tiếng Anh cơ bản qua công thức, ví dụ và câu hỏi tương tác cùng NnaKiddy.">
+  <title>Ngữ pháp tiếng Anh | NnaKiddy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/resources.css">
+  <link rel="stylesheet" href="css/grammar.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="resources-page grammar-page">
+  <header class="site-header" id="site-header">
+    <a class="resources-brand" href="index.html" aria-label="NnaKiddy về trang đầu">
+      <img src="assets/favicon.svg" alt="" width="48" height="48">
+      <span><b>Nna</b><strong>Kiddy</strong></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Menu chính">
+      <a class="nav-link" href="index.html#adventure-map">Bản đồ</a>
+      <a class="nav-link" href="index.html#practice">Luyện tập</a>
+      <a class="nav-link" href="resources.html">Học liệu</a>
+      <a class="nav-link" href="grammar.html" aria-current="page">Ngữ pháp</a>
+      <a class="nav-link" href="games.html">Trò chơi</a>
+    </nav>
+    <div class="header-right"><a class="btn btn-primary btn-small header-cta" href="index.html#register">Tư vấn cho bé</a></div>
+  </header>
+  <main>
+    <section class="grammar-hero">
+      <div class="resource-container grammar-hero-inner">
+        <div>
+          <a class="grammar-breadcrumb" href="resources.html">← Kho học liệu</a>
+          <p class="resource-eyebrow"><span></span> GRAMMAR CLUB</p>
+          <h1>Khám phá <em>các thì</em></h1>
+          <p>Học từng chút một cùng Bunny. Xem công thức, đọc ví dụ và luyện tập ngay sau mỗi bài.</p>
+        </div>
+        <div class="grammar-hero-art" aria-hidden="true"><span>✦</span><b>Aa</b><i>✓</i></div>
+      </div>
+    </section>
+    <div class="resource-container grammar-layout">
+      <aside class="grammar-sidebar" aria-label="Danh sách bài học">
+        <h2>Chọn bài học</h2>
+        <p id="grammar-progress" class="grammar-progress" aria-live="polite"></p>
+        <div id="tense-list" class="tense-list"></div>
+      </aside>
+      <article class="grammar-lesson" id="grammar-lesson" aria-labelledby="lesson-title">
+        <p class="resource-eyebrow" id="lesson-number"></p>
+        <h2 id="lesson-title" tabindex="-1"></h2>
+        <p class="lesson-intro" id="lesson-intro"></p>
+        <section class="lesson-section">
+          <h3>01 · Khi nào dùng?</h3>
+          <p id="lesson-use"></p>
+          <p class="lesson-cues" id="lesson-cues"></p>
+        </section>
+        <section class="lesson-section">
+          <h3>02 · Công thức</h3>
+          <p class="formula-key">S = chủ ngữ · V = động từ nguyên mẫu</p>
+          <div class="formula-list" id="formula-list"></div>
+          <p class="lesson-note" id="lesson-note"></p>
+        </section>
+        <section class="lesson-section">
+          <h3>03 · Ví dụ</h3>
+          <div id="example-list" class="example-list"></div>
+        </section>
+        <section class="lesson-section grammar-quiz" aria-labelledby="quiz-title">
+          <h3 id="quiz-title">04 · Thử sức cùng Bunny</h3>
+          <p id="quiz-status" aria-live="polite"></p>
+          <div id="quiz-content"></div>
+        </section>
+        <button class="btn btn-primary grammar-next-lesson" id="next-lesson" type="button">Bài tiếp theo →</button>
+      </article>
+      <noscript>Vui lòng bật JavaScript để xem các bài ngữ pháp và làm bài luyện tập.</noscript>
+    </div>
+  </main>
+  <footer class="resource-footer"><span>NnaKiddy</span> · LEARN • PLAY • GROW</footer>
+  <script src="js/main.js"></script>
+  <script src="js/grammar.js"></script>
+</body>
+</html>
