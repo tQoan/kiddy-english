@@ -179,6 +179,15 @@
     'future-simple', 'future-continuous', 'future-perfect', 'future-perfect-continuous'
   ];
   lessons.sort((a, b) => lessonOrder.indexOf(a.id) - lessonOrder.indexOf(b.id));
+  lessons.push(...window.grammarTopicLessons);
+  const categories = [
+    { id: 'tenses', name: 'Các thì', english: 'Tenses', icon: '◷' },
+    { id: 'conditionals', name: 'Câu điều kiện', english: 'Conditional Sentences', icon: '◇' },
+    { id: 'comparisons', name: 'Câu so sánh', english: 'Comparisons', icon: '⇄' },
+    { id: 'relatives', name: 'Mệnh đề quan hệ', english: 'Relative Clauses', icon: '↗' },
+    { id: 'questions', name: 'Câu hỏi', english: 'Questions', icon: '?' }
+  ];
+  const categoryOf = (lesson) => lesson.category || 'tenses';
 
   const byId = (id) => document.getElementById(id);
   const make = (tag, className, text) => {
@@ -197,21 +206,44 @@
   let question = 0;
   let score = 0;
   const compact = window.matchMedia('(max-width: 760px)');
-  const picker = byId('tense-picker');
-  const syncPicker = () => { picker.open = !compact.matches; };
-  syncPicker();
-  compact.addEventListener('change', syncPicker);
+  const categoryRoot = byId('grammar-categories');
+
+  categories.forEach((category) => {
+    const group = make('details', 'grammar-category');
+    group.dataset.category = category.id;
+    const summary = make('summary', 'category-summary');
+    const icon = make('span', 'category-icon', category.icon);
+    icon.setAttribute('aria-hidden', 'true');
+    const heading = make('span', 'category-heading');
+    heading.append(make('b', '', category.name), make('small', '', category.english));
+    const entries = lessons.filter((lesson) => categoryOf(lesson) === category.id);
+    summary.append(icon, heading, make('span', 'category-count', String(entries.length)));
+    const list = make('div', 'tense-list');
+    entries.forEach((lesson) => {
+      const button = make('button');
+      button.type = 'button';
+      button.dataset.lesson = lesson.id;
+      button.append(make('b', 'lesson-button-name'), make('span', '', lesson.english));
+      button.addEventListener('click', () => selectLesson(lessons.indexOf(lesson), true));
+      list.append(button);
+    });
+    group.append(summary, list);
+    group.addEventListener('toggle', () => {
+      if (group.open) {
+        categoryRoot.querySelectorAll('details').forEach((other) => {
+          if (other !== group) other.open = false;
+        });
+      }
+    });
+    categoryRoot.append(group);
+  });
 
   function renderList() {
-    const list = byId('tense-list');
-    list.replaceChildren();
-    lessons.forEach((lesson, index) => {
-      const button = make('button', '', (completed.includes(lesson.id) ? '✓ ' : '') + lesson.name);
-      button.type = 'button';
+    categoryRoot.querySelectorAll('[data-lesson]').forEach((button) => {
+      const index = lessons.findIndex((lesson) => lesson.id === button.dataset.lesson);
+      const lesson = lessons[index];
       button.setAttribute('aria-pressed', String(index === current));
-      button.append(make('span', '', lesson.english));
-      button.addEventListener('click', () => selectLesson(index, true));
-      list.append(button);
+      button.querySelector('b').textContent = (completed.includes(lesson.id) ? '✓ ' : '') + lesson.name;
     });
     byId('grammar-progress').textContent = 'Đã luyện xong ' + new Set(completed).size + '/' + lessons.length + ' bài';
   }
@@ -221,10 +253,14 @@
     question = 0;
     score = 0;
     const lesson = lessons[index];
-    byId('current-tense').textContent = lesson.name + ' · ' + lesson.english;
-    if (focus && compact.matches) picker.open = false;
+    byId('current-lesson').textContent = 'Đang học · ' + lesson.name;
+    categoryRoot.querySelectorAll('details').forEach((group) => {
+      group.open = group.dataset.category === categoryOf(lesson) && !compact.matches;
+    });
     const url = new URL(location.href);
-    url.searchParams.set('tense', lesson.id);
+    const parameter = categoryOf(lesson) === 'tenses' ? 'tense' : 'topic';
+    url.searchParams.delete(parameter === 'tense' ? 'topic' : 'tense');
+    url.searchParams.set(parameter, lesson.id);
     history.replaceState(null, '', url);
     byId('lesson-number').textContent = 'BÀI ' + String(index + 1).padStart(2, '0') + ' / ' + lessons.length;
     byId('lesson-title').textContent = lesson.name + ' · ' + lesson.english;
@@ -304,7 +340,8 @@
   }
 
   byId('next-lesson').addEventListener('click', () => selectLesson((current + 1) % lessons.length, true));
-  const requested = new URLSearchParams(location.search).get('tense');
+  const params = new URLSearchParams(location.search);
+  const requested = params.get('topic') || params.get('tense');
   const initial = lessons.findIndex((lesson) => lesson.id === requested);
   selectLesson(initial < 0 ? 0 : initial, false);
 })();

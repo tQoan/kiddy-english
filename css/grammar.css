@@ -23,17 +23,37 @@
 .grammar-hero-art span, .grammar-hero-art i { position: absolute; font-size: 1.4rem; font-style: normal; }
 .grammar-hero-art span { top: 10px; left: 13px; }
 .grammar-hero-art i { bottom: 10px; right: 13px; color: #0052b4; }
-.grammar-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); align-items: start; gap: 24px; padding-block: 32px 64px; }
+.grammar-layout { display: grid; grid-template-columns: 285px minmax(0, 1fr); align-items: start; gap: 24px; padding-block: 32px 64px; }
 .grammar-sidebar, .grammar-lesson { border: 2px solid #18243b; border-radius: 22px; background: #fff; box-shadow: 5px 5px 0 #18243b; }
 .grammar-sidebar { padding: 18px; }
 .grammar-sidebar h2 { font: 700 1.55rem/1.2 'Fredoka', sans-serif; }
 .grammar-progress { margin: 6px 0 14px; color: #4b5870; font-size: .85rem; font-weight: 700; }
+.current-lesson { margin: 0 0 12px; padding: 9px 11px; border-radius: 10px; background: #eaf6ff; color: #0052b4; font-size: .85rem; font-weight: 700; }
+.grammar-categories { display: grid; gap: 9px; }
+.grammar-category { border: 2px solid #18243b; border-radius: 14px; background: #fff9ee; }
+.category-summary {
+  display: flex; align-items: center; gap: 9px; padding: 10px; cursor: pointer; list-style: none;
+}
+.category-summary::-webkit-details-marker { display: none; }
+.category-summary::after { content: '⌄'; font-size: 1.1rem; font-weight: 700; }
+.grammar-category[open] .category-summary::after { transform: rotate(180deg); }
+.grammar-category[open] .category-summary { background: #a8dfff; border-radius: 11px 11px 0 0; }
+.category-icon {
+  display: grid; place-items: center; flex: 0 0 34px; height: 34px; border: 1px solid #18243b;
+  border-radius: 9px; background: #fff0ad; font-size: 1.2rem; font-weight: 700;
+}
+.category-heading { flex: 1; min-width: 0; line-height: 1.25; }
+.category-heading b, .category-heading small { display: block; }
+.category-heading small { margin-top: 3px; font-size: .68rem; color: #4b5870; }
+.category-count { font-size: .75rem; font-weight: 700; color: #4b5870; }
+.grammar-category .tense-list { padding: 8px; gap: 6px; }
 .tense-list { display: grid; gap: 8px; }
-.tense-picker summary { display: none; }
 .tense-list button, .quiz-option {
   text-align: left; border: 2px solid #18243b; border-radius: 13px; padding: 11px 12px;
   background: #fff9ee; color: #18243b; font: 700 .95rem/1.35 'Quicksand', sans-serif; cursor: pointer;
 }
+.tense-list button b { display: block; }
+.tense-list button { padding: 8px 10px; }
 .tense-list button span { display: block; font-size: .77rem; color: #4b5870; margin-top: 3px; }
 .tense-list button[aria-pressed=true] { background: #a8dfff; box-shadow: 2px 2px 0 #18243b; }
 .grammar-lesson { min-width: 0; padding: clamp(18px, 3.5vw, 36px); }
@@ -64,17 +84,13 @@
 .formula-key { line-height: 1.5; }
 .grammar-quiz [hidden] { display: none !important; }
 .grammar-lesson { scroll-margin-top: 90px; }
-.grammar-page button:focus-visible, .grammar-page a:focus-visible, .resources-page a:focus-visible { outline: 3px solid #0052b4; outline-offset: 3px; }
+.grammar-page button:focus-visible, .grammar-page a:focus-visible, .grammar-page summary:focus-visible, .resources-page a:focus-visible { outline: 3px solid #0052b4; outline-offset: 3px; }
 @media (max-width: 760px) {
   .grammar-feature { flex-wrap: wrap; gap: 12px; padding: 16px; }
   .grammar-feature .btn { margin-left: 0; }
   .grammar-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
-  .tense-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .tense-picker summary {
-    display: list-item; cursor: pointer; padding: 10px 12px; margin-bottom: 8px;
-    border: 2px solid #18243b; border-radius: 12px; background: #a8dfff; font-weight: 700;
-  }
-  .tense-picker summary span { display: block; margin-left: 16px; font-size: .85rem; }
+  .grammar-category .tense-list { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 320px; overflow: auto; }
+  .tense-list button { overflow-wrap: anywhere; font-size: .85rem; }
   .grammar-hero-inner { grid-template-columns: minmax(0, 1fr) 80px; gap: 12px; }
   .grammar-hero-art { width: 74px; height: 78px; border-radius: 15px; }
   .grammar-hero-art b { font-size: 2rem; }
