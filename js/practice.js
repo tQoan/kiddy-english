@@ -351,5 +351,6 @@
     if (lessons[event.detail]) renderIntro(event.detail);
   });
   updateStats();
-  renderIntro('review');
+  const requestedPractice = new URLSearchParams(window.location.search).get('practice');
+  renderIntro(keys.includes(requestedPractice) ? requestedPractice : 'review');
 })();

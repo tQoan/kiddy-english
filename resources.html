@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Kho thẻ từ, truyện ngắn, bài nghe và phiếu luyện viết tiếng Anh cho trẻ cùng NnaKiddy.">
+  <title>Kho học liệu | NnaKiddy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/resources.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body class="resources-page">
+  <header class="site-header" id="site-header">
+    <a class="resources-brand" href="index.html" aria-label="NnaKiddy về trang đầu">
+      <img src="assets/favicon.svg" alt="" width="48" height="48">
+      <span><b>Nna</b><strong>Kiddy</strong></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Menu chính">
+      <a class="nav-link" href="index.html#adventure-map">Bản đồ</a>
+      <a class="nav-link" href="index.html#practice">Luyện tập</a>
+      <a class="nav-link" href="resources.html" aria-current="page">Học liệu</a>
+      <a class="nav-link" href="games.html">Trò chơi</a>
+      <a class="nav-link" href="index.html#leaderboard">Tiến độ</a>
+    </nav>
+    <div class="header-right"><a class="btn btn-primary btn-small header-cta" href="index.html#register">Tư vấn cho bé</a></div>
+  </header>
+
+  <main class="resource-main">
+    <section class="resource-hero">
+      <div class="resource-container resource-hero-inner">
+        <div>
+          <p class="resource-eyebrow"><span></span> NNAKIDDY RESOURCE LIBRARY</p>
+          <h1>Kho học liệu <em>cùng Bunny</em></h1>
+          <p>Thẻ từ, truyện ngắn, bài nghe và phiếu viết để bé khám phá tại lớp hoặc cùng ba mẹ ở nhà.</p>
+        </div>
+        <div class="resource-hero-art" aria-hidden="true">
+          <svg viewBox="0 0 220 170" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 132 112 151 198 123 106 106z" fill="#0052B4" stroke="#17243B" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M22 118 112 137 198 109 198 123 112 151 22 132z" fill="#fff9ee" stroke="#17243B" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M32 95 112 112 190 89 105 72z" fill="#ff5c77" stroke="#17243B" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M32 95 112 112 190 89 190 105 112 130 32 112z" fill="#fff9ee" stroke="#17243B" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M52 70 112 82 177 64 111 53z" fill="#f5c542" stroke="#17243B" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M52 70 112 82 177 64 177 78 112 98 52 85z" fill="#fff9ee" stroke="#17243B" stroke-width="4" stroke-linejoin="round"/>
+            <path d="m37 29 4 10 11 1-8 7 3 10-10-6-9 6 3-10-8-7 10-1z" fill="#f5c542" stroke="#17243B" stroke-width="2"/>
+            <path d="m188 29 3 7 8 2-7 4-2 8-4-7-8-2 7-4z" fill="#ff5c77"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="resource-container resource-library" aria-labelledby="library-heading">
+      <div class="library-heading">
+        <div><p class="resource-eyebrow"><span></span> THƯ VIỆN</p><h2 id="library-heading">Chọn học liệu</h2></div>
+        <button class="resource-saved-filter" id="saved-filter" type="button" aria-pressed="false">♡ Đã lưu</button>
+      </div>
+      <div class="resource-filters">
+        <label class="resource-search"><span>Tìm học liệu</span><input id="resource-search" type="search" placeholder="Tìm theo tên..."></label>
+        <label class="resource-age"><span>Độ tuổi</span><select id="resource-age"><option value="all">Tất cả</option><option value="6-8">6–8 tuổi</option><option value="9-12">9–12 tuổi</option></select></label>
+      </div>
+      <div class="resource-categories" aria-label="Lọc theo kỹ năng">
+        <button type="button" data-category="all" aria-pressed="true">Tất cả</button>
+        <button type="button" data-category="vocab" aria-pressed="false">📚 Từ vựng</button>
+        <button type="button" data-category="listening" aria-pressed="false">🎧 Nghe</button>
+        <button type="button" data-category="reading" aria-pressed="false">📖 Đọc</button>
+        <button type="button" data-category="writing" aria-pressed="false">✏️ Viết</button>
+      </div>
+      <p class="resource-count" id="resource-count" aria-live="polite"></p>
+      <div class="resource-grid" id="resource-grid"></div>
+      <noscript>Vui lòng bật JavaScript để xem và tìm kiếm học liệu.</noscript>
+      <a class="resource-back" href="index.html">← Về trang chủ</a>
+    </section>
+  </main>
+
+  <dialog class="resource-reader" id="resource-reader" aria-labelledby="reader-title">
+    <div class="reader-shell">
+      <button class="reader-close" type="button" aria-label="Đóng học liệu">×</button>
+      <div id="reader-content"></div>
+      <div class="reader-actions">
+        <button class="btn btn-secondary" id="reader-print" type="button">🖨️ In / Lưu PDF</button>
+        <button class="btn btn-secondary" id="reader-save" type="button">♡ Lưu học liệu</button>
+        <a class="btn btn-primary" id="reader-practice" href="index.html#practice">Luyện tập →</a>
+      </div>
+    </div>
+  </dialog>
+  <footer class="resource-footer"><span>NnaKiddy</span> · LEARN • PLAY • GROW</footer>
+  <script src="js/main.js"></script>
+  <script src="js/resources.js"></script>
+</body>
+</html>
