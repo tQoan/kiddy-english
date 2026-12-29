@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/practice.css">
   <link rel="stylesheet" href="css/resources.css">
+  <link rel="stylesheet" href="css/interactive.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 </head>
 <body class="home-page">
@@ -58,33 +59,6 @@
   <main id="home">
     <section class="hero" aria-label="Giới thiệu NnaKiddy">
       <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>NNAKIDDY ENGLISH CLUB · 6–12 TUỔI</p>
-          <h1 class="hero-title">
-            Bé học tiếng Anh.
-            <span class="title-line2">Cả thế giới <span class="title-highlight">mở ra.</span></span>
-            <span class="title-line3">Vui khám phá · Vững nền tảng · Sẵn sàng Pre-IELTS</span>
-          </h1>
-          <p class="hero-desc">
-            Mỗi ngày là một chuyến phiêu lưu cùng Kiddy Bunny: khám phá từ mới, nghe chuyện, đọc và thử viết bằng tiếng Anh.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#register" id="btn-explore">
-              <span class="btn-icon">🐰</span> Tư vấn cho bé
-            </a>
-            <a class="btn btn-secondary" href="#adventure-map" id="btn-test">
-              <span class="btn-icon">🧭</span> Xem các chặng học
-            </a>
-          </div>
-          <div class="hero-trust">
-            <div class="hero-facts" aria-label="Thông tin chương trình">
-              <span>👧 6–12 tuổi</span>
-              <span>🧭 5 chặng khám phá</span>
-              <span>🎧📖✏️ Nghe · Đọc · Viết</span>
-            </div>
-          </div>
-        </div>
-
         <div class="hero-visual" aria-label="Kiddy Bunny đội mũ cử nhân, vẫy tay chào bé">
           <div class="hero-scene-head" aria-hidden="true">
             <span class="hero-scene-brand"><i></i> KIDDY'S ADVENTURE CLUB</span>
@@ -258,15 +232,69 @@
               <span class="bubble-text">Bấm để chào! 👋</span>
             </button>
           </div>
-          <div class="hero-journey" aria-label="Năm chặng học">
-            <span><i>01</i> WORDS</span><b>·</b><span><i>02</i> LISTEN</span><b>·</b><span><i>03</i> READ</span><b>·</b><span><i>04</i> WRITE</span><b>·</b><span><i>05</i> PLAY</span>
+          <div class="hero-journey" id="bunny-scenes" role="group" aria-label="Chọn chặng cho Bunny">
+            <button type="button" data-scene="vocab" aria-pressed="true"><i>01</i> Từ vựng</button>
+            <button type="button" data-scene="listening" aria-pressed="false"><i>02</i> Nghe</button>
+            <button type="button" data-scene="reading" aria-pressed="false"><i>03</i> Đọc</button>
+            <button type="button" data-scene="writing" aria-pressed="false"><i>04</i> Viết</button>
+            <button type="button" data-scene="game" aria-pressed="false"><i>05</i> Chơi</button>
+          </div>
+          <a class="scene-start" href="#bunny-challenge">Thử thách cùng Bunny <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>NNAKIDDY ENGLISH CLUB · 6–12 TUỔI</p>
+          <h1 class="hero-title">
+            Bé học tiếng Anh.
+            <span class="title-line2">Cả thế giới <span class="title-highlight">mở ra.</span></span>
+            <span class="title-line3">Vui khám phá · Vững nền tảng · Sẵn sàng Pre-IELTS</span>
+          </h1>
+          <p class="hero-desc">
+            Mỗi ngày là một chuyến phiêu lưu cùng Kiddy Bunny: khám phá từ mới, nghe chuyện, đọc và thử viết bằng tiếng Anh.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#register" id="btn-explore">
+              <span class="btn-icon">🐰</span> Tư vấn cho bé
+            </a>
+            <a class="btn btn-secondary" href="#adventure-map" id="btn-test">
+              <span class="btn-icon">🧭</span> Xem các chặng học
+            </a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-facts" aria-label="Thông tin chương trình">
+              <span>👧 6–12 tuổi</span>
+              <span>🧭 5 chặng khám phá</span>
+              <span>🎧📖✏️ Nghe · Đọc · Viết</span>
+            </div>
           </div>
         </div>
+
       </div>
       <a class="scroll-hint" href="#adventure-map" aria-label="Cuộn xuống bản đồ">
         <span>Khám phá bản đồ</span>
         <span class="scroll-arrow">↓</span>
       </a>
+    </section>
+    <section class="bunny-challenge" id="bunny-challenge" aria-labelledby="challenge-heading">
+      <div class="section-inner challenge-layout">
+        <div class="challenge-intro">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> BUNNY CHALLENGE</p>
+          <h2 id="challenge-heading">Thử sức cùng <span class="text-coral">Bunny</span></h2>
+          <p>Chọn một chặng và trả lời 3 câu hỏi nhỏ. Bunny sẽ giúp bé xem đáp án sau mỗi câu.</p>
+          <div class="challenge-badge"><span aria-hidden="true">🏅</span><div><strong id="challenge-badges">0/5 chặng</strong><small>Đã hoàn thành trên thiết bị này</small></div></div>
+          <label class="challenge-select">Chọn chặng
+            <select id="challenge-select">
+              <option value="vocab">Từ vựng</option><option value="listening">Nghe</option><option value="reading">Đọc</option><option value="writing">Viết</option><option value="game">Chơi</option>
+            </select>
+          </label>
+        </div>
+        <div class="challenge-card">
+          <div class="challenge-card-head"><span id="challenge-label">TỪ VỰNG</span><span id="challenge-step">1 / 3</span></div>
+          <div class="challenge-meter" id="challenge-meter" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div id="challenge-content"></div>
+          <p class="challenge-feedback" id="challenge-feedback" role="status"></p>
+          <button class="btn btn-primary" id="challenge-next" type="button" hidden>Câu tiếp theo →</button>
+        </div>
+      </div>
     </section>
     <section class="promo-ribbon" aria-label="Tư vấn chương trình học">
       <div class="promo-ribbon-inner">
@@ -675,5 +703,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <script src="js/main.js"></script>
   <script src="js/practice.js"></script>
+  <script src="js/interactive.js"></script>
 </body>
 </html>

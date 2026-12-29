@@ -1,0 +1,89 @@
+.home-page .hero-visual[data-scene] { transition: background .3s ease; }
+.home-page .hero-inner .hero-copy { grid-column: 1; grid-row: 1; }
+.home-page .hero-inner .hero-visual { grid-column: 2; grid-row: 1; }
+@media (max-width: 1020px) {
+  .home-page .hero-inner .hero-copy { grid-column: 1; grid-row: 1; }
+  .home-page .hero-inner .hero-visual { grid-column: 1; grid-row: 2; }
+}
+.home-page .hero-visual[data-scene="listening"] { background: linear-gradient(145deg, #c9dcff, #a8dfff 65%, #d9d0ff); }
+.home-page .hero-visual[data-scene="reading"] { background: linear-gradient(145deg, #ffe6b0, #fff1c9 65%, #ffc9d2); }
+.home-page .hero-visual[data-scene="writing"] { background: linear-gradient(145deg, #ffdce5, #ffc2d0 65%, #ffe5c0); }
+.home-page .hero-visual[data-scene="game"] { background: linear-gradient(145deg, #c5f0d5, #a8e4d0 65%, #bde9ff); }
+.home-page .hero-journey {
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px;
+  padding: 12px 0 0; letter-spacing: 0;
+}
+.hero-journey button {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  min-height: 52px; padding: 6px 3px; border: 2px solid #18243b; border-radius: 11px;
+  background: #fff9ee; color: #18243b; cursor: pointer;
+  font: 700 .72rem/1.15 'Quicksand', sans-serif;
+}
+.hero-journey button[aria-pressed="true"] { background: #f5c542; box-shadow: 2px 2px 0 #18243b; }
+.hero-journey button:hover { background: #fff0ad; }
+.home-page .hero-journey button i { width: 19px; height: 19px; }
+.scene-start {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 13px; padding: 8px 14px;
+  border: 2px solid #18243b; border-radius: 999px; background: #18243b; color: white;
+  text-decoration: none; font: 700 .85rem/1.3 'Quicksand', sans-serif;
+}
+.scene-start:hover { background: #0052b4; }
+.bunny-challenge { padding: clamp(34px, 6vw, 74px) 0; background: #fff4d9; border-block: 3px solid #18243b; scroll-margin-top: 80px; }
+.challenge-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(20px, 5vw, 64px); align-items: center; }
+.challenge-intro h2 { margin: 12px 0; color: #18243b; font: 700 clamp(2.1rem, 4.5vw, 3.6rem)/1.05 'Fredoka', sans-serif; }
+.challenge-intro > p:not(.eyebrow) { max-width: 460px; color: #43516a; line-height: 1.6; font-weight: 700; }
+.challenge-badge { display: inline-flex; align-items: center; gap: 10px; margin: 18px 0; padding: 10px 14px; border: 2px solid #18243b; border-radius: 15px; background: #fff; box-shadow: 3px 3px 0 #18243b; }
+.challenge-badge > span { font-size: 1.8rem; }
+.challenge-badge strong, .challenge-badge small { display: block; }
+.challenge-badge strong { color: #0052b4; font: 700 1.2rem 'Fredoka', sans-serif; }
+.challenge-badge small { color: #43516a; font-weight: 700; font-size: .75rem; }
+.challenge-select { display: grid; gap: 5px; max-width: 260px; color: #18243b; font-weight: 700; }
+.challenge-select select { min-height: 44px; padding: 8px 12px; border: 2px solid #18243b; border-radius: 12px; background: white; color: #18243b; font: 700 1rem 'Quicksand', sans-serif; }
+.challenge-card { min-width: 0; padding: clamp(18px, 3vw, 32px); border: 3px solid #18243b; border-radius: 24px; background: #fff; box-shadow: 7px 7px 0 #18243b; color: #18243b; }
+.challenge-card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font: 700 .78rem 'Quicksand', sans-serif; letter-spacing: .09em; }
+.challenge-card-head span { padding: 6px 11px; border: 2px solid #18243b; border-radius: 999px; background: #a8dfff; }
+.challenge-card-head span:last-child { background: #fff0ad; letter-spacing: 0; }
+.challenge-meter { display: flex; gap: 5px; margin: 15px 0; }
+.challenge-meter i { flex: 1; height: 7px; border-radius: 999px; background: #e1e7ee; }
+.challenge-meter i.filled { background: #0052b4; }
+.challenge-prompt, #challenge-content h3 { margin: 10px 0 15px; font: 700 clamp(1.25rem, 2.5vw, 1.65rem)/1.3 'Fredoka', sans-serif; }
+.challenge-options { display: grid; gap: 9px; }
+.challenge-choice, .challenge-word, .challenge-audio {
+  min-height: 44px; border: 2px solid #18243b; border-radius: 12px; background: #f0f8ff; color: #18243b;
+  cursor: pointer; font: 700 1rem/1.3 'Quicksand', sans-serif;
+}
+.challenge-choice { padding: 11px 14px; text-align: left; }
+.challenge-choice:not(:disabled):hover, .challenge-word:not(:disabled):hover, .challenge-audio:hover { background: #fff0ad; }
+.challenge-choice:disabled, .challenge-word:disabled { cursor: default; }
+.challenge-choice.correct { background: #c6efda; border-color: #197548; }
+.challenge-choice.incorrect { background: #ffdce4; border-color: #a92a45; }
+.challenge-audio { padding: 8px 12px; margin: 0 6px 10px 0; background: #a8dfff; }
+.challenge-text-link { border: 0; background: transparent; color: #0052b4; text-decoration: underline; font: 700 .85rem 'Quicksand', sans-serif; cursor: pointer; padding: 9px 3px; }
+.challenge-transcript, .challenge-assembled { padding: 10px 12px; margin: 8px 0; border-radius: 10px; background: #fff0ad; font-weight: 700; }
+.challenge-word-bank { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.challenge-word { padding: 8px 13px; }
+.challenge-word:disabled { opacity: .45; }
+.challenge-feedback { font-weight: 700; line-height: 1.5; }
+.challenge-feedback:not(:empty) { margin: 13px 0; padding: 10px 13px; border-radius: 12px; background: #d9f1e4; }
+.challenge-feedback[data-result="incorrect"] { background: #ffe1e7; }
+.challenge-result-next { margin: 8px 0 0 8px; }
+.challenge-card [hidden] { display: none !important; }
+.home-page .hero-journey button:focus-visible, .scene-start:focus-visible,
+.bunny-challenge button:focus-visible, .challenge-select select:focus-visible { outline: 3px solid #0052b4; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .challenge-layout { grid-template-columns: minmax(0, 1fr); }
+  .hero-journey button { font-size: .66rem; }
+  .challenge-select { max-width: none; }
+}
+@media (max-width: 680px) {
+  .home-page .hero-inner { gap: 16px; }
+  .home-page .hero-inner .hero-visual { grid-row: 1; width: 100%; margin: 0; }
+  .home-page .hero-inner .hero-copy { grid-row: 2; padding-top: 4px; }
+}
+@media (max-width: 380px) {
+  .home-page .hero-journey { gap: 3px; }
+  .hero-journey button { font-size: .59rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .hero-visual[data-scene] { transition: none; }
+}
