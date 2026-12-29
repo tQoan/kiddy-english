@@ -8,36 +8,37 @@
   <title>Mini-Games cùng Kiddy Bunny | NnaKiddy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/studio.css">
+  <link rel="icon" type="image/svg+xml" href="assets/studio-mark.svg">
 </head>
 <body class="games-page">
   <header class="site-header">
     <a class="games-brand" href="index.html#home" aria-label="NnaKiddy về trang đầu">
-      <img src="assets/favicon.svg" alt="" width="48" height="48">
-      <span><b>Nna</b><strong>Kiddy</strong></span>
+      <span class="studio-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M9 29V11h5l12 14V11h5v18h-5L14 15v14z" fill="currentColor"/></svg></span>
+      <span><b>NnaKiddy</b><small>ENGLISH STUDIO</small></span>
     </a>
     <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span><span></span>
     </button>
     <nav class="main-nav" id="main-nav" aria-label="Menu chính">
-      <a class="nav-link" href="index.html#adventure-map">Adventure Map</a>
-      <a class="nav-link" href="index.html#skills">Lessons</a>
+      <a class="nav-link" href="index.html#explore">Mục tiêu</a>
+      <a class="nav-link" href="index.html#practice">Luyện tập</a>
       <a class="nav-link" href="resources.html">Học liệu</a>
       <a class="nav-link" href="games.html" aria-current="page">Games</a>
-      <a class="nav-link" href="index.html#parents">For Parents</a>
+      <a class="nav-link" href="grammar.html">Ngữ pháp</a>
     </nav>
     <div class="header-right">
-      <a class="btn btn-primary btn-small header-cta" href="index.html#register">Đăng ký học</a>
+      <a class="btn btn-primary btn-small header-cta" href="index.html#practice">Luyện tập</a>
     </div>
   </header>
 
   <main class="games-main">
     <section class="games-hero section-inner" aria-labelledby="games-heading">
-      <p class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span>LEARN • PLAY • GROW</p>
-      <h1 class="section-title" id="games-heading">Cùng Kiddy Bunny <span class="text-coral">chơi và học!</span></h1>
-      <p class="section-desc">Chọn trò chơi yêu thích để ôn từ vựng tiếng Anh thật vui nhé!</p>
+      <p class="studio-kicker"><span></span> VOCABULARY PRACTICE</p>
+      <h1 class="section-title" id="games-heading">Ôn từ vựng <span class="text-coral">tương tác</span></h1>
+      <p class="section-desc">Chọn một hoạt động ngắn để ôn từ và luyện phát âm.</p>
 
       <div class="game-choice-grid">
         <article class="game-choice-card game-choice-pink">
@@ -58,11 +59,11 @@
           <div class="game-choice-icon">🎧</div>
           <p class="game-choice-tag">NGHE VÀ CHỌN</p>
           <h2>Nghe chọn từ</h2>
-          <p>Lắng nghe phát âm rồi chọn từ bé vừa nghe thấy.</p>
+          <p>Nghe phát âm rồi chọn từ bạn vừa nghe.</p>
           <button class="btn btn-primary" type="button" data-open-game="listen">Chơi ngay <span>→</span></button>
         </article>
       </div>
-      <a class="games-home-link" href="index.html#adventure-map">← Quay lại Adventure Map</a>
+      <a class="games-home-link" href="index.html#explore">← Quay lại trang chủ</a>
     </section>
   </main>
 

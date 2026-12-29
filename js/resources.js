@@ -101,6 +101,35 @@
   const saveReader = document.getElementById('reader-save');
   const practiceLink = document.getElementById('reader-practice');
   const categories = Array.from(document.querySelectorAll('[data-category]'));
+  resources.unshift(
+    { id: 'workplace-words', skill: 'vocab', age: 'starter', minutes: 6, icon: '▤', title: 'Workplace Vocabulary', description: 'Từ vựng thường gặp trong công việc.', words: [
+      ['deadline', 'hạn chót', 'The deadline is Friday.'], ['agenda', 'chương trình họp', 'Please review the agenda.'],
+      ['invoice', 'hóa đơn', 'I sent the invoice yesterday.'], ['feedback', 'phản hồi', 'Thank you for your feedback.']
+    ] },
+    { id: 'travel-words', skill: 'vocab', age: 'intermediate', minutes: 7, icon: '↗', title: 'Travel Essentials', description: 'Từ vựng khi đặt vé và lưu trú.', words: [
+      ['itinerary', 'lịch trình', 'Could you confirm the itinerary?'], ['reservation', 'đặt chỗ', 'I have a reservation.'],
+      ['departure', 'khởi hành', 'The departure is at noon.'], ['luggage', 'hành lý', 'Where can I leave my luggage?']
+    ] },
+    { id: 'meeting-listen', skill: 'listening', age: 'starter', minutes: 6, icon: '◖))', title: 'A Meeting Update', description: 'Nghe thông báo thay đổi lịch họp.', audio: 'The meeting has been moved to Friday at ten. Please send your notes before Thursday.', questions: [
+      ['When is the meeting?', 'Friday at ten.'], ['When should notes be sent?', 'Before Thursday.']
+    ] },
+    { id: 'flight-listen', skill: 'listening', age: 'intermediate', minutes: 8, icon: '◖))', title: 'Airport Announcement', description: 'Luyện nghe thông báo tại sân bay.', audio: 'Flight two hundred and ten will board at gate twelve. Boarding will begin in fifteen minutes.', questions: [
+      ['Which gate should passengers go to?', 'Gate twelve.'], ['When will boarding begin?', 'In fifteen minutes.']
+    ] },
+    { id: 'email-reading', skill: 'reading', age: 'starter', minutes: 6, icon: '≡', title: 'An Email Request', description: 'Đọc email ngắn và tìm thông tin cần phản hồi.', passage: 'Hi Alex, could you review the attached proposal by Wednesday? We will discuss your feedback in Thursday’s meeting. Thanks, Jamie.', questions: [
+      ['What should Alex review?', 'The proposal.'], ['When is the review due?', 'By Wednesday.']
+    ] },
+    { id: 'remote-reading', skill: 'reading', age: 'intermediate', minutes: 9, icon: '≡', title: 'Flexible Working', description: 'Đọc đoạn văn về lịch làm việc linh hoạt.', passage: 'The company introduced flexible hours to help staff manage their schedules. Employees can start between seven and ten, but everyone must be available for the team meeting at eleven.', questions: [
+      ['Why were flexible hours introduced?', 'To help staff manage their schedules.'], ['When must everyone be available?', 'At eleven.']
+    ] },
+    { id: 'email-writing', skill: 'writing', age: 'starter', minutes: 7, icon: '✎', title: 'Write a Meeting Request', description: 'Luyện viết lời mời họp lịch sự.', questions: [
+      ['Viết câu đề nghị họp vào thứ Hai.', 'Could we meet on Monday?'], ['Viết câu nhờ xác nhận thời gian.', 'Could you confirm the time?']
+    ] },
+    { id: 'opinion-writing', skill: 'writing', age: 'intermediate', minutes: 10, icon: '✎', title: 'Express an Opinion', description: 'Luyện diễn đạt quan điểm rõ ràng.', questions: [
+      ['Nêu quan điểm về làm việc từ xa.', 'I believe remote work can improve flexibility.'], ['Thêm một lý do.', 'One reason is that employees save commuting time.']
+    ] }
+  );
+  const levelLabel = (level) => ({ starter: 'Cơ bản', intermediate: 'Trung cấp', '6-8': 'Thiếu nhi 6–8', '9-12': 'Thiếu nhi 9–12' }[level] || level);
   const storageKey = 'nnakiddy.savedResources.v1';
   let saved = new Set();
   let category = 'all';
@@ -144,7 +173,7 @@
     const filtered = resources.filter((item) => {
       const words = [item.title, item.description, skillInfo[item.skill], ...(item.words || []).flat()].join(' ');
       return (category === 'all' || item.skill === category) &&
-        (age.value === 'all' || item.age === age.value) &&
+        (age.value === 'all' || (age.value === 'studio' ? ['starter', 'intermediate'].includes(item.age) : item.age === age.value)) &&
         (!savedOnly || saved.has(item.id)) && (!term || normalize(words).includes(term));
     });
     grid.replaceChildren();
@@ -159,7 +188,7 @@
       const art = element('div', 'resource-card-art', item.icon);
       art.setAttribute('aria-hidden', 'true');
       card.append(art);
-      card.append(element('p', 'resource-card-meta', skillInfo[item.skill] + ' · ' + item.age + ' tuổi · ' + item.minutes + ' phút'));
+      card.append(element('p', 'resource-card-meta', skillInfo[item.skill] + ' · ' + levelLabel(item.age) + ' · ' + item.minutes + ' phút'));
       card.append(element('h3', '', item.title));
       card.append(element('p', '', item.description));
       const actions = element('div', 'resource-card-actions');
@@ -185,7 +214,7 @@
   function openReader(item) {
     current = item;
     content.replaceChildren();
-    content.append(element('p', 'reader-meta', skillInfo[item.skill] + ' · ' + item.age + ' tuổi · ' + item.minutes + ' phút'));
+    content.append(element('p', 'reader-meta', skillInfo[item.skill] + ' · ' + levelLabel(item.age) + ' · ' + item.minutes + ' phút'));
     const title = element('h2', '', item.title);
     title.id = 'reader-title';
     content.append(title, element('p', '', item.description));
@@ -202,7 +231,7 @@
       content.append(list);
     }
     if (item.passage) {
-      content.append(element('h3', '', 'Đọc cùng Bunny'), element('p', 'reader-passage', item.passage));
+      content.append(element('h3', '', 'Bài đọc'), element('p', 'reader-passage', item.passage));
     }
     if (item.audio) {
       content.append(element('h3', '', 'Bài nghe'));

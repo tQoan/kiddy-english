@@ -4,7 +4,7 @@
   const panel = document.getElementById('practice-panel');
   if (!panel) return;
 
-  const lessons = {
+  const lessons = window.studioPracticeLessons || {
     vocab: {
       title: 'Từ vựng',
       icon: '📚',
@@ -58,11 +58,11 @@
   const keys = Object.keys(lessons);
   const bank = {};
   keys.forEach((key) => lessons[key].questions.forEach((question, index) => {
-    question.id = key + '-' + index;
+    question.id = (window.studioPracticeLessons ? 'studio-' : '') + key + '-' + index;
     question.skill = key;
     bank[question.id] = question;
   }));
-  const storageKey = 'nnakiddy.practice.v1';
+  const storageKey = window.studioPracticeLessons ? 'nnakiddy.practice.studio.v1' : 'nnakiddy.practice.v1';
   const emptyState = () => ({ completed: {}, days: {}, missed: [] });
   let state = emptyState();
   try {
@@ -195,7 +195,7 @@
     intro.append(element('h3', '', lesson.title));
     intro.append(element('p', '', lesson.description));
     const best = key !== 'review' && Object.prototype.hasOwnProperty.call(state.completed, key);
-    if (best) intro.append(element('p', 'practice-muted', 'Kết quả tốt nhất của bé đã được lưu.'));
+    if (best) intro.append(element('p', 'practice-muted', 'Kết quả tốt nhất đã được lưu trên thiết bị này.'));
     intro.append(button('Bắt đầu 5 câu →', 'btn btn-primary practice-primary', () => start(key)));
     panel.append(intro);
   }
