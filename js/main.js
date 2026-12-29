@@ -193,11 +193,11 @@
   const gameModal = $('game-modal');
   const gameContent = $('game-content');
   const gameWords = [
-    { word: 'meeting', meaning: 'cuộc họp', emoji: '▤' },
-    { word: 'flight', meaning: 'chuyến bay', emoji: '✈' },
-    { word: 'invoice', meaning: 'hóa đơn', emoji: '≡' },
-    { word: 'hotel', meaning: 'khách sạn', emoji: '⌂' },
-    { word: 'report', meaning: 'báo cáo', emoji: '▧' }
+    { word: 'apple', meaning: 'quả táo', emoji: '🍎' },
+    { word: 'cat', meaning: 'con mèo', emoji: '🐱' },
+    { word: 'book', meaning: 'quyển sách', emoji: '📚' },
+    { word: 'star', meaning: 'ngôi sao', emoji: '⭐' },
+    { word: 'happy', meaning: 'vui vẻ', emoji: '😊' }
   ];
 
   function makeButton(label, cls, onClick) {
@@ -433,7 +433,6 @@
   const sectionIds = ['adventure-map', 'practice', 'skills', 'community', 'leaderboard', 'parents'];
   const navLinks = $$('.nav-link[href^="#"]');
   function onScroll() {
-    if (document.body.classList.contains('studio-page')) return;
     let current = '';
     sectionIds.forEach((id) => {
       const el = $(id);
@@ -467,7 +466,7 @@
   }
 
   // -------------------- Bunny pop on click --------------------
-  if (document.body.classList.contains('home-page') && !document.body.classList.contains('studio-page') && window.matchMedia('(pointer: fine)').matches) {
+  if (window.matchMedia('(pointer: fine)').matches) {
     document.addEventListener('pointerdown', (e) => {
       if (e.button !== 0) return;
       const pop = document.createElement('span');
